@@ -1,0 +1,55 @@
+{
+  "config": {
+    "run_name": "stage_a_variant_a_equivalence_v7",
+    "purpose": "Variant A exact-equivalence gate only; no metadata features, alpha tuning, metrics, or test evaluation",
+    "spark": {
+      "version_expected": "4.2.0",
+      "master": "local[2]",
+      "driver_memory": "4g",
+      "shuffle_partitions": 8,
+      "adaptive_enabled": true,
+      "ranking": "score descending, AppID ascending",
+      "driver_host": "127.0.0.1",
+      "driver_bind_address": "127.0.0.1",
+      "local_ip": "127.0.0.1"
+    },
+    "paths": {
+      "l1": "data/processed/scgrec_l1_train_parquet",
+      "test_game": "data/external/scgrec/steam_data/test_data/test_game.txt",
+      "saved_edges": "data/processed/shared_audience_baseline_v1/top_shared_audience_game_pairs_parquet",
+      "diagnostic_a_regenerated_edges": "data/processed/baseline_reconstruction_diagnostic_v4/results/A_original_8/regenerated_edges_parquet",
+      "graph_edges": "data/processed/Student_B_Graph_Analytics/behavioral_graph_v1/edges_parquet",
+      "diagnostic_a_top20": "data/processed/baseline_reconstruction_diagnostic_v4/results/A_original_8/top20_ranked_parquet",
+      "diagnostic_a_candidate_keys": "data/processed/baseline_reconstruction_diagnostic_v4/results/A_original_8/candidate_pairs_after_seen_parquet",
+      "diagnostic_a_scored_candidates_for_mismatch_users": "data/processed/baseline_reconstruction_diagnostic_v4/results/A_original_8/all_candidate_scores_for_mismatched_users_parquet",
+      "diagnostic_report": "data/processed/baseline_reconstruction_diagnostic_v4/results/diagnostic_report.json",
+      "output_root": "data/processed",
+      "saved_recommendations": "data/processed/shared_audience_baseline_v1/user_recommendations_parquet"
+    },
+    "constants": {
+      "known_train_test_overlap": {
+        "user_id": "76561197973222695",
+        "app_id": 220
+      },
+      "expected_test_users": 50000,
+      "expected_test_interactions_raw": 116314,
+      "expected_eligible_candidate_pairs": 9836175,
+      "expected_diagnostic_a_score_reference_rows": 893,
+      "expected_historical_substitution_rows": 6,
+      "expected_historical_affected_users": 3
+    },
+    "provenance": "The saved recommendation artifact has no verified execution manifest. This run reconstructs Variant A using approved top-level inputs; it does not prove historical artifact provenance.",
+    "saved_recommendation_preflight": {
+      "expected_rows_per_rank": 50000,
+      "expected_rows": 1000000,
+      "required_fields": [
+        "user_id",
+        "rank",
+        "app_id"
+      ],
+      "expected_users": 50000
+    },
+    "saved_artifact_runtime_reported": "4.3.0"
+  },
+  "config_path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\config\\stage_a_variant_a_equivalence_v7.json"
+}

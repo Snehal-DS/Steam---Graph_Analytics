@@ -1,0 +1,57 @@
+{
+  "config": {
+    "output_name": "stage_a_metadata_context_v1",
+    "graph_name": "behavioral_graph_v1",
+    "alphas": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "selection_metric": "ndcg_at_20",
+    "k_values": [
+      10,
+      20
+    ],
+    "expected_users_per_split": 50000,
+    "expected_interactions_per_split": 116314,
+    "expected_directed_edges": 125062,
+    "expected_metadata_games": 2238,
+    "known_test_train_overlap": {
+      "user_id": "76561197973222695",
+      "app_id": 220
+    },
+    "baseline_metric_tolerance": 1e-09,
+    "paths": {
+      "project_config": "config/project_config.json",
+      "l1_parquet": "data/processed/scgrec_l1_train_parquet",
+      "l2_parquet": "data/processed/scgrec_l2_game_metadata_parquet",
+      "directed_graph_root": "data/processed/Student_B_Graph_Analytics/behavioral_graph_v1",
+      "shared_audience_edges": "data/processed/shared_audience_baseline_v1/top_shared_audience_game_pairs_parquet",
+      "saved_baseline_recommendations": "data/processed/shared_audience_baseline_v1/user_recommendations_parquet",
+      "test_game": "data/external/scgrec/steam_data/test_data/test_game.txt",
+      "test_time": "data/external/scgrec/steam_data/test_data/test_time.txt",
+      "validation_game": "data/external/scgrec/steam_data/valid_data/valid_game.txt",
+      "validation_time": "data/external/scgrec/steam_data/valid_data/valid_time.txt",
+      "output_root": "data/processed"
+    },
+    "metrics": {
+      "test_baseline_expected": {
+        "precision_at_10": 0.0867779999999716,
+        "recall_at_10": 0.5806404021012163,
+        "ndcg_at_10": 0.4593807543017853,
+        "precision_at_20": 0.05407800000000906,
+        "recall_at_20": 0.6570189295103379,
+        "ndcg_at_20": 0.48175388718177115
+      }
+    }
+  },
+  "config_path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\config\\stage_a_metadata_context_v1.json"
+}

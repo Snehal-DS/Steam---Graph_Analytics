@@ -1,0 +1,79 @@
+{
+  "run_name": "student_b_probabilistic_recommender_v1",
+  "output_name": "probabilistic_recommender_v1",
+  "paths": {
+    "l1_parquet": "data/processed/scgrec_l1_train_parquet",
+    "l2_parquet": "data/processed/scgrec_l2_game_metadata_parquet",
+    "shared_audience_edges": "data/processed/shared_audience_baseline_v1/top_shared_audience_game_pairs_parquet",
+    "directed_graph_edges": "data/processed/Student_B_Graph_Analytics/behavioral_graph_v1/edges_parquet",
+    "graph_build_report": "data/processed/Student_B_Graph_Analytics/behavioral_graph_v1/behavioral_graph_build_report.json",
+    "metadata_context_edges": "data/processed/stage_a_metadata_context_v3/directed_edge_metadata_jaccard_parquet",
+    "metadata_context_report": "data/processed/stage_a_metadata_context_v3/run_report.json",
+    "v8_scores": "data/processed/stage_a_variant_a_equivalence_v8/variant_a_eligible_candidate_scores_parquet",
+    "v8_top20": "data/processed/stage_a_variant_a_equivalence_v8/variant_a_top20_parquet",
+    "v8_report": "data/processed/stage_a_variant_a_equivalence_v8/run_report.json",
+    "validation_game": "data/external/scgrec/steam_data/valid_data/valid_game.txt",
+    "validation_time": "data/external/scgrec/steam_data/valid_data/valid_time.txt",
+    "test_game": "data/external/scgrec/steam_data/test_data/test_game.txt",
+    "test_time": "data/external/scgrec/steam_data/test_data/test_time.txt",
+    "output_root": "data/processed/Student_B_Graph_Analytics"
+  },
+  "graph_membership": {
+    "hash_expression": "pmod(xxhash64(user_id), 39)",
+    "graph_builder_remainder": 0,
+    "expected_graph_builder_users": 100302,
+    "training_pool_remainders": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38],
+    "pilot_training_users": 25000,
+    "cohort_order_hash_sql": "sha2(cast(user_id as string), 256)",
+    "cohort_order_secondary": "user_id ascending",
+    "cohort_selection_note": "Deterministic SHA-256 ordering is used for pilot cohort selection. Graph membership is reproduced with the original Spark xxhash64 predicate, whose default seed is implicit in the original expression."
+  },
+  "negative_sampling": {
+    "negatives_per_positive": 4,
+    "seed": 20261211,
+    "sampling_rule": "rank non-positive generated candidates by sha2(concat(user_id, candidate_app_id, seed), 256), then candidate_app_id; take four per covered positive count",
+    "interpretation": "Sampled unobserved items; not confirmed dislikes or population-calibrated Bernoulli outcomes"
+  },
+  "model": {
+    "alphas": [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0],
+    "selection_metric": "mean_validation_ndcg_at_20",
+    "alpha_tie_break": "smaller alpha",
+    "formula": "sigmoid(beta_0 + beta_B * log1p(B) + alpha * C)",
+    "baseline_coefficient_lower_bound": 0.000001,
+    "regularization": 0.01,
+    "max_iterations": 100,
+    "tolerance": 0.000001,
+    "optimizer_step_size": 0.1,
+    "optimizer_backtracking_steps": 20,
+    "convergence_criterion": "L2 norm of projected-gradient mapping <= tolerance; require success before returning parameters",
+    "context_coefficient_is_fixed": true,
+    "feature_standardization": "none; formula scales C by the fixed alpha directly"
+  },
+  "ablations": {
+    "prepared_but_not_run": ["without_genre", "without_publisher"],
+    "reuse_training_cohort_and_negative_sample": true,
+    "reuse_graph_edges": true,
+    "feature_generation": "recompute edge weighted-Jaccard C from L2 using the retained metadata feature type only"
+  },
+  "evaluation": {
+    "k_values": [10, 20],
+    "known_test_train_overlap": {
+      "user_id": "76561197973222695",
+      "app_id": 220
+    },
+    "test_pair_exclusion": "Exclude the documented overlapping user-game pair from test relevance; seen-game filtering also excludes it from recommendations.",
+    "minimum_training_positive_candidate_coverage": 0.5,
+    "tie_break": "score descending, candidate_app_id ascending",
+    "probability_scope": "sampled-candidate interaction probabilities/scores; not calibrated population-level play probabilities"
+  },
+  "runtime": {
+    "spark_version_expected": "4.2.0",
+    "master": "local[2]",
+    "driver_memory": "4g",
+    "shuffle_partitions": 8,
+    "adaptive_enabled": true,
+    "driver_host": "127.0.0.1",
+    "driver_bind_address": "127.0.0.1",
+    "local_ip": "127.0.0.1"
+  }
+}

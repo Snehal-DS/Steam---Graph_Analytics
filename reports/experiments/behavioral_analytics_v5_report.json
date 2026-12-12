@@ -1,0 +1,259 @@
+{
+  "status": "COMPLETED",
+  "spark_version": "4.2.0",
+  "master": "local[2]",
+  "driver_memory": "4g",
+  "shuffle_partitions": 16,
+  "graph_name": "behavioral_graph_v1",
+  "graph_input": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\student_b_graph_analytics\\behavioral_graph_v1",
+  "output_dir": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\student_b_graph_analytics\\behavioral_analytics_v5",
+  "vertex_count": 2527,
+  "edge_count": 125062,
+  "in_degree_summary": {
+    "count": 2490,
+    "min": 1.0,
+    "median": 38.0,
+    "mean": 50.225703,
+    "max": 301.0
+  },
+  "out_degree_summary": {
+    "count": 2527,
+    "min": 5.0,
+    "median": 50.0,
+    "mean": 49.490305,
+    "max": 50.0
+  },
+  "weighted_degree_summary": {
+    "weighted_out_degree": {
+      "count": 2527,
+      "min": 0.001429,
+      "median": 3.938254,
+      "mean": 4.353576,
+      "max": 14.229203
+    },
+    "weighted_in_degree": {
+      "count": 2490,
+      "min": 0.010989,
+      "median": 2.441935,
+      "mean": 4.418268,
+      "max": 27.249076
+    }
+  },
+  "lpa_summary": {
+    "max_iter": 5,
+    "num_communities": 29,
+    "community_size_stats": {
+      "count": 29,
+      "min": 5.0,
+      "median": 45.0,
+      "mean": 87.137931,
+      "max": 416.0
+    },
+    "top_10_communities": [
+      {
+        "label": 104,
+        "community_size": 416
+      },
+      {
+        "label": 49,
+        "community_size": 390
+      },
+      {
+        "label": 19,
+        "community_size": 352
+      },
+      {
+        "label": 1,
+        "community_size": 213
+      },
+      {
+        "label": 25,
+        "community_size": 144
+      },
+      {
+        "label": 20,
+        "community_size": 85
+      },
+      {
+        "label": 84,
+        "community_size": 84
+      },
+      {
+        "label": 127,
+        "community_size": 83
+      },
+      {
+        "label": 2,
+        "community_size": 81
+      },
+      {
+        "label": 101,
+        "community_size": 75
+      }
+    ]
+  },
+  "pagerank_summary": {
+    "reset_probability": 0.15,
+    "max_iter": 10,
+    "weighted": false,
+    "stats": {
+      "count": 2527,
+      "min": 0.15,
+      "median": 0.384344,
+      "mean": 1.0,
+      "max": 9.285198
+    },
+    "top_10_vertices": [
+      {
+        "id": "game:40800",
+        "vertex_type": "game",
+        "vertex_name": "Super Meat Boy",
+        "app_id": 40800,
+        "pagerank": 9.285197562700603
+      },
+      {
+        "id": "game:3830",
+        "vertex_type": "game",
+        "vertex_name": "Psychonauts",
+        "app_id": 3830,
+        "pagerank": 9.125488048624709
+      },
+      {
+        "id": "game:35700",
+        "vertex_type": "game",
+        "vertex_name": "Trine",
+        "app_id": 35700,
+        "pagerank": 8.707642893647233
+      },
+      {
+        "id": "game:26800",
+        "vertex_type": "game",
+        "vertex_name": "Braid",
+        "app_id": 26800,
+        "pagerank": 8.55936832996811
+      },
+      {
+        "id": "game:200900",
+        "vertex_type": "game",
+        "vertex_name": "Cave Story+",
+        "app_id": 200900,
+        "pagerank": 8.496531096311845
+      },
+      {
+        "id": "game:107100",
+        "vertex_type": "game",
+        "vertex_name": "Bastion",
+        "app_id": 107100,
+        "pagerank": 8.437051644879077
+      },
+      {
+        "id": "game:46520",
+        "vertex_type": "game",
+        "vertex_name": "Wasteland Angel",
+        "app_id": 46520,
+        "pagerank": 8.188825171232983
+      },
+      {
+        "id": "game:16710",
+        "vertex_type": "game",
+        "vertex_name": "Insecticide Part 1",
+        "app_id": 16710,
+        "pagerank": 8.112166699580577
+      },
+      {
+        "id": "game:41800",
+        "vertex_type": "game",
+        "vertex_name": "Gratuitous Space Battles",
+        "app_id": 41800,
+        "pagerank": 8.015389147945697
+      },
+      {
+        "id": "game:46440",
+        "vertex_type": "game",
+        "vertex_name": "Future Wars",
+        "app_id": 46440,
+        "pagerank": 7.855602008285059
+      }
+    ]
+  },
+  "top_10_in_degree": [
+    {
+      "id": "game:46520",
+      "inDegree": 301,
+      "vertex_type": "game",
+      "vertex_name": "Wasteland Angel",
+      "app_id": 46520
+    },
+    {
+      "id": "game:16710",
+      "inDegree": 298,
+      "vertex_type": "game",
+      "vertex_name": "Insecticide Part 1",
+      "app_id": 16710
+    },
+    {
+      "id": "game:46850",
+      "inDegree": 247,
+      "vertex_type": "game",
+      "vertex_name": "Zombie Pirates",
+      "app_id": 46850
+    },
+    {
+      "id": "game:11370",
+      "inDegree": 244,
+      "vertex_type": "game",
+      "vertex_name": "Nikopol: Secrets of the Immortals",
+      "app_id": 11370
+    },
+    {
+      "id": "game:36270",
+      "inDegree": 225,
+      "vertex_type": "game",
+      "vertex_name": "Super Granny Collection",
+      "app_id": 36270
+    },
+    {
+      "id": "game:36280",
+      "inDegree": 224,
+      "vertex_type": "game",
+      "vertex_name": "Super Granny Collection",
+      "app_id": 36280
+    },
+    {
+      "id": "game:36290",
+      "inDegree": 223,
+      "vertex_type": "game",
+      "vertex_name": "Super Granny Collection",
+      "app_id": 36290
+    },
+    {
+      "id": "game:46400",
+      "inDegree": 221,
+      "vertex_type": "game",
+      "vertex_name": "Greed: Black Border",
+      "app_id": 46400
+    },
+    {
+      "id": "game:34630",
+      "inDegree": 220,
+      "vertex_type": "game",
+      "vertex_name": "Massive Assault",
+      "app_id": 34630
+    },
+    {
+      "id": "game:34640",
+      "inDegree": 220,
+      "vertex_type": "game",
+      "vertex_name": "Massive Assault: Phantom Renaissance",
+      "app_id": 34640
+    }
+  ],
+  "runtime_seconds": {
+    "in_degree_seconds": 4.0497,
+    "out_degree_seconds": 0.5299,
+    "weighted_out_degree_seconds": 1.5873,
+    "weighted_in_degree_seconds": 0.4685,
+    "label_propagation_seconds": 16.627,
+    "pagerank_seconds": 3.6239
+  }
+}

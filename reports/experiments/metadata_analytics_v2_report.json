@@ -1,0 +1,242 @@
+{
+  "status": "COMPLETED",
+  "spark_version": "4.2.0",
+  "master": "local[2]",
+  "driver_memory": "4g",
+  "shuffle_partitions": 16,
+  "graph_name": "metadata_graph_v1",
+  "graph_input": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\student_b_graph_analytics\\metadata_graph_v1",
+  "output_dir": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\student_b_graph_analytics\\metadata_analytics_v2",
+  "vertex_count": 2940,
+  "edge_count": 6185,
+  "in_degree_summary": {
+    "count": 702,
+    "min": 1.0,
+    "median": 1.0,
+    "mean": 8.810541,
+    "max": 948.0
+  },
+  "out_degree_summary": {
+    "count": 2236,
+    "min": 1.0,
+    "median": 3.0,
+    "mean": 2.7661,
+    "max": 8.0
+  },
+  "weighted_degree_summary": {},
+  "lpa_summary": {
+    "max_iter": 5,
+    "num_communities": 66,
+    "community_size_stats": {
+      "count": 66,
+      "min": 1.0,
+      "median": 2.0,
+      "mean": 44.545455,
+      "max": 2027.0
+    },
+    "top_10_communities": [
+      {
+        "label": 130,
+        "community_size": 2027
+      },
+      {
+        "label": 0,
+        "community_size": 491
+      },
+      {
+        "label": 1,
+        "community_size": 107
+      },
+      {
+        "label": 8589934709,
+        "community_size": 33
+      },
+      {
+        "label": 9,
+        "community_size": 28
+      },
+      {
+        "label": 60129542318,
+        "community_size": 26
+      },
+      {
+        "label": 34359738513,
+        "community_size": 23
+      },
+      {
+        "label": 60129542314,
+        "community_size": 22
+      },
+      {
+        "label": 17179869331,
+        "community_size": 19
+      },
+      {
+        "label": 111669149866,
+        "community_size": 16
+      }
+    ]
+  },
+  "pagerank_summary": {
+    "reset_probability": 0.15,
+    "max_iter": 10,
+    "weighted": false,
+    "stats": {
+      "count": 2940,
+      "min": 0.607363,
+      "median": 0.607363,
+      "mean": 1.0,
+      "max": 172.525069
+    },
+    "top_10_vertices": [
+      {
+        "id": "genre:bd938c688f49b77c7fc537c6b9222e2c97ebddd63076b87f2feaec66fb9c05d0",
+        "vertex_type": "genre",
+        "vertex_name": "Action",
+        "app_id": null,
+        "pagerank": 172.52506920630415
+      },
+      {
+        "id": "genre:edb945ceb76842650f31c6a9aca3738c8b279d26215c172000dbb359d1122565",
+        "vertex_type": "genre",
+        "vertex_name": "Indie",
+        "app_id": null,
+        "pagerank": 106.05189439326207
+      },
+      {
+        "id": "genre:73dff70e25ad51ca765a584eef93a1cd909527e2ef4860e0b12f0a7e7ae1979a",
+        "vertex_type": "genre",
+        "vertex_name": "Strategy",
+        "app_id": null,
+        "pagerank": 92.00044932446764
+      },
+      {
+        "id": "genre:47360b8c5f58c5ba04c8ce848545342c0490cfab23ce9f50e16e40b1df254ef8",
+        "vertex_type": "genre",
+        "vertex_name": "Adventure",
+        "app_id": null,
+        "pagerank": 77.17400218981444
+      },
+      {
+        "id": "genre:c633eb52f63cec1d6b02d42448254cd801f5cbcaa254313c2795ce38bcd3a7fa",
+        "vertex_type": "genre",
+        "vertex_name": "Casual",
+        "app_id": null,
+        "pagerank": 53.00512333182039
+      },
+      {
+        "id": "genre:7b7961caebbc881749ffcc9dc39fcc35bb3ebb05d3a264fac2b26814c45a47d5",
+        "vertex_type": "genre",
+        "vertex_name": "RPG",
+        "app_id": null,
+        "pagerank": 46.03686526463837
+      },
+      {
+        "id": "genre:32e4bc02a7ccf34d72692db7f08aa945102e290beb4832d5673b987015d8cb4f",
+        "vertex_type": "genre",
+        "vertex_name": "Simulation",
+        "app_id": null,
+        "pagerank": 38.188509688883
+      },
+      {
+        "id": "publisher:ff1a199925e407fa66d7b12bb36a68d12b990ad9b7f203f4690210027b938776",
+        "vertex_type": "publisher",
+        "vertex_name": "Ubisoft",
+        "app_id": null,
+        "pagerank": 25.990063215304907
+      },
+      {
+        "id": "genre:0323eeb8b2e7c8900df1fadcf87b06f40d9c6d1f57aeb95d30f7d6e3abc7f2ec",
+        "vertex_type": "genre",
+        "vertex_name": "Racing",
+        "app_id": null,
+        "pagerank": 18.651820022312005
+      },
+      {
+        "id": "publisher:a16c069f2b4e417cd64f2ca6d4c3dc781b728fdd6b888acfe5ed613d03e80a3a",
+        "vertex_type": "publisher",
+        "vertex_name": "PopCap Games Inc.",
+        "app_id": null,
+        "pagerank": 16.18115522869129
+      }
+    ]
+  },
+  "top_10_in_degree": [
+    {
+      "id": "genre:bd938c688f49b77c7fc537c6b9222e2c97ebddd63076b87f2feaec66fb9c05d0",
+      "inDegree": 948,
+      "vertex_type": "genre",
+      "vertex_name": "Action",
+      "app_id": null
+    },
+    {
+      "id": "genre:edb945ceb76842650f31c6a9aca3738c8b279d26215c172000dbb359d1122565",
+      "inDegree": 695,
+      "vertex_type": "genre",
+      "vertex_name": "Indie",
+      "app_id": null
+    },
+    {
+      "id": "genre:73dff70e25ad51ca765a584eef93a1cd909527e2ef4860e0b12f0a7e7ae1979a",
+      "inDegree": 510,
+      "vertex_type": "genre",
+      "vertex_name": "Strategy",
+      "app_id": null
+    },
+    {
+      "id": "genre:47360b8c5f58c5ba04c8ce848545342c0490cfab23ce9f50e16e40b1df254ef8",
+      "inDegree": 449,
+      "vertex_type": "genre",
+      "vertex_name": "Adventure",
+      "app_id": null
+    },
+    {
+      "id": "genre:c633eb52f63cec1d6b02d42448254cd801f5cbcaa254313c2795ce38bcd3a7fa",
+      "inDegree": 315,
+      "vertex_type": "genre",
+      "vertex_name": "Casual",
+      "app_id": null
+    },
+    {
+      "id": "genre:7b7961caebbc881749ffcc9dc39fcc35bb3ebb05d3a264fac2b26814c45a47d5",
+      "inDegree": 301,
+      "vertex_type": "genre",
+      "vertex_name": "RPG",
+      "app_id": null
+    },
+    {
+      "id": "genre:32e4bc02a7ccf34d72692db7f08aa945102e290beb4832d5673b987015d8cb4f",
+      "inDegree": 232,
+      "vertex_type": "genre",
+      "vertex_name": "Simulation",
+      "app_id": null
+    },
+    {
+      "id": "genre:0323eeb8b2e7c8900df1fadcf87b06f40d9c6d1f57aeb95d30f7d6e3abc7f2ec",
+      "inDegree": 98,
+      "vertex_type": "genre",
+      "vertex_name": "Racing",
+      "app_id": null
+    },
+    {
+      "id": "publisher:ff1a199925e407fa66d7b12bb36a68d12b990ad9b7f203f4690210027b938776",
+      "inDegree": 94,
+      "vertex_type": "publisher",
+      "vertex_name": "Ubisoft",
+      "app_id": null
+    },
+    {
+      "id": "genre:c59885fd6110b3b1917925e7ee79a04b37e4cc146a1c38bd8f548161e6612b8e",
+      "inDegree": 75,
+      "vertex_type": "genre",
+      "vertex_name": "Free to Play",
+      "app_id": null
+    }
+  ],
+  "runtime_seconds": {
+    "in_degree_seconds": 1.6432,
+    "out_degree_seconds": 0.2401,
+    "label_propagation_seconds": 4.7218,
+    "pagerank_seconds": 3.4509
+  }
+}

@@ -1,0 +1,933 @@
+{
+  "status": "COMPLETED",
+  "spark": {
+    "python": "3.13.7",
+    "spark_version": "4.2.0",
+    "master": "local[2]",
+    "driver_memory": "4g",
+    "adaptive_enabled": "true",
+    "shuffle_partitions_A": 8,
+    "shuffle_partitions_B_C": 16,
+    "java_home": "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot",
+    "spark_home": "C:\\NAACOD~1\\CODESK~1\\ADVBIG~1\\STEAM-~1\\VENV_G~1\\Lib\\SITE-P~1\\pyspark",
+    "temp_directory": "C:\\NAACOD~1\\CODESK~1\\ADVBIG~1\\STEAM-~1\\data\\PROCES~1\\BASELI~4\\results\\LAUNCH~1",
+    "os": "Windows-11-10.0.26300-SP0"
+  },
+  "source_hashes": {
+    "original_baseline": "e55973afd01560e120d1c7eeb00954ce75c652f0ae281e0ca68a76bc03b1db9c",
+    "stage_a": "8b3d6fdd61e9e4a471672f0d97868511ef0c5e74e57a586dc97f900e2f468446"
+  },
+  "variants": {
+    "A_original_8": {
+      "top20_ranked_parquet": {
+        "rows": 1000000,
+        "schema": "user_id: string\nrank: int32 not null\ncandidate_app_id: int64\nrecommendation_score: double\n-- schema metadata --\norg.apache.spark.version: '4.2.0'\norg.apache.spark.sql.parquet.row.metadata: '{\"type\":\"struct\",\"fields\":[{\"' + 278",
+        "null_counts": {
+          "user_id": 0,
+          "rank": 0,
+          "candidate_app_id": 0,
+          "recommendation_score": 0
+        }
+      },
+      "top25_ranked_parquet": {
+        "rows": 1250000,
+        "schema": "user_id: string\nrank: int32 not null\ncandidate_app_id: int64\nrecommendation_score: double\n-- schema metadata --\norg.apache.spark.version: '4.2.0'\norg.apache.spark.sql.parquet.row.metadata: '{\"type\":\"struct\",\"fields\":[{\"' + 278",
+        "null_counts": {
+          "user_id": 0,
+          "rank": 0,
+          "candidate_app_id": 0,
+          "recommendation_score": 0
+        }
+      },
+      "history_pairs_parquet": {
+        "rows": 986490,
+        "schema": "user_id: string\napp_id: int32\n-- schema metadata --\norg.apache.spark.version: '4.2.0'\norg.apache.spark.sql.parquet.row.metadata: '{\"type\":\"struct\",\"fields\":[{\"' + 129"
+      },
+      "candidate_pairs_before_seen_parquet": {
+        "rows": 10746714,
+        "schema": "user_id: string\ncandidate_app_id: int64\n-- schema metadata --\norg.apache.spark.version: '4.2.0'\norg.apache.spark.sql.parquet.row.metadata: '{\"type\":\"struct\",\"fields\":[{\"' + 136"
+      },
+      "candidate_pairs_after_seen_parquet": {
+        "rows": 9836175,
+        "schema": "user_id: string\ncandidate_app_id: int64\n-- schema metadata --\norg.apache.spark.version: '4.2.0'\norg.apache.spark.sql.parquet.row.metadata: '{\"type\":\"struct\",\"fields\":[{\"' + 136"
+      },
+      "all_candidate_scores_for_mismatched_users_parquet": {
+        "rows": 893,
+        "schema": "user_id: string\ncandidate_app_id: int64\nrecommendation_score: double\n-- schema metadata --\norg.apache.spark.version: '4.2.0'\norg.apache.spark.sql.parquet.row.metadata: '{\"type\":\"struct\",\"fields\":[{\"' + 214"
+      },
+      "saved_vs_regenerated_mismatches_parquet": {
+        "rows": 6,
+        "schema": "user_id: string\nrank: int32\nsaved_app_id: int64\nsaved_score: double\nregenerated_app_id: int64\nregenerated_score: double\nscore_delta_regenerated_minus_saved: double\n-- schema metadata --\norg.apache.spark.version: '4.2.0'\norg.apache.spark.sql.parquet.row.metadata: '{\"type\":\"struct\",\"fields\":[{\"' + 506",
+        "null_counts": {
+          "user_id": 0,
+          "rank": 0,
+          "saved_app_id": 0,
+          "saved_score": 0,
+          "regenerated_app_id": 0,
+          "regenerated_score": 0,
+          "score_delta_regenerated_minus_saved": 0
+        }
+      },
+      "cutoff_margins_for_mismatched_users_parquet": {
+        "rows": 3,
+        "schema": "user_id: string\nrank20_score: double\nrank21_score: double\nrank20_minus_rank21_margin: double\nsaved_rank20_score: double\n-- schema metadata --\norg.apache.spark.version: '4.2.0'\norg.apache.spark.sql.parquet.row.metadata: '{\"type\":\"struct\",\"fields\":[{\"' + 364",
+        "null_counts": {
+          "user_id": 0,
+          "rank20_score": 0,
+          "rank21_score": 0,
+          "rank20_minus_rank21_margin": 0,
+          "saved_rank20_score": 0
+        }
+      },
+      "per_user_candidate_counts_parquet": {
+        "rows": 50000,
+        "schema": "user_id: string\npre_seen_candidate_count: int64 not null\nfiltered_candidate_count: int64 not null\n-- schema metadata --\norg.apache.spark.version: '4.2.0'\norg.apache.spark.sql.parquet.row.metadata: '{\"type\":\"struct\",\"fields\":[{\"' + 226",
+        "null_counts": {
+          "user_id": 0,
+          "pre_seen_candidate_count": 0,
+          "filtered_candidate_count": 0
+        },
+        "candidate_distribution": {
+          "pre_seen_candidate_count": {
+            "min": 51,
+            "p50": 144.0,
+            "p95": 639.0,
+            "max": 2147,
+            "zero_users": 0
+          },
+          "filtered_candidate_count": {
+            "min": 46,
+            "p50": 136.0,
+            "p95": 575.0,
+            "max": 1426,
+            "zero_users": 0
+          }
+        }
+      },
+      "regenerated_edges_parquet": {
+        "rows": 125062,
+        "schema": "source_app_id: int32\ncandidate_app_id: int32\nshared_users: int64 not null\nco_purchase_score: double\nneighbor_rank: int32 not null\n-- schema metadata --\norg.apache.spark.version: '4.2.0'\norg.apache.spark.sql.parquet.row.metadata: '{\"type\":\"struct\",\"fields\":[{\"' + 363"
+      },
+      "pair_scores_31110_31120_for_mismatch_users": [
+        {
+          "user_id": "76561198011181634",
+          "candidate_app_id": 31110,
+          "recommendation_score": 1.1642758581467523
+        },
+        {
+          "user_id": "76561198011181634",
+          "candidate_app_id": 31120,
+          "recommendation_score": 1.1642758581467523
+        },
+        {
+          "user_id": "76561198024021870",
+          "candidate_app_id": 31110,
+          "recommendation_score": 1.3897612311675605
+        },
+        {
+          "user_id": "76561198024021870",
+          "candidate_app_id": 31120,
+          "recommendation_score": 1.3897612311675607
+        },
+        {
+          "user_id": "76561198035384730",
+          "candidate_app_id": 31110,
+          "recommendation_score": 1.3897612311675607
+        },
+        {
+          "user_id": "76561198035384730",
+          "candidate_app_id": 31120,
+          "recommendation_score": 1.3897612311675605
+        }
+      ],
+      "mismatches": {
+        "variant": "A_original_8",
+        "mismatched_user_rank_rows": 6,
+        "affected_users": 3,
+        "mismatch_rows": [
+          {
+            "user_id": "76561198011181634",
+            "rank": 15,
+            "saved_app_id": 31120,
+            "saved_score": 1.1642758581467525,
+            "regenerated_app_id": 31110,
+            "regenerated_score": 1.1642758581467523,
+            "score_delta_regenerated_minus_saved": -2.220446049250313e-16
+          },
+          {
+            "user_id": "76561198011181634",
+            "rank": 16,
+            "saved_app_id": 31110,
+            "saved_score": 1.1642758581467523,
+            "regenerated_app_id": 31120,
+            "regenerated_score": 1.1642758581467523,
+            "score_delta_regenerated_minus_saved": 0.0
+          },
+          {
+            "user_id": "76561198024021870",
+            "rank": 8,
+            "saved_app_id": 31110,
+            "saved_score": 1.3897612311675607,
+            "regenerated_app_id": 31120,
+            "regenerated_score": 1.3897612311675607,
+            "score_delta_regenerated_minus_saved": 0.0
+          },
+          {
+            "user_id": "76561198024021870",
+            "rank": 9,
+            "saved_app_id": 31120,
+            "saved_score": 1.3897612311675607,
+            "regenerated_app_id": 31110,
+            "regenerated_score": 1.3897612311675605,
+            "score_delta_regenerated_minus_saved": -2.220446049250313e-16
+          },
+          {
+            "user_id": "76561198035384730",
+            "rank": 12,
+            "saved_app_id": 31120,
+            "saved_score": 1.3897612311675607,
+            "regenerated_app_id": 31110,
+            "regenerated_score": 1.3897612311675607,
+            "score_delta_regenerated_minus_saved": 0.0
+          },
+          {
+            "user_id": "76561198035384730",
+            "rank": 13,
+            "saved_app_id": 31110,
+            "saved_score": 1.3897612311675605,
+            "regenerated_app_id": 31120,
+            "regenerated_score": 1.3897612311675605,
+            "score_delta_regenerated_minus_saved": 0.0
+          }
+        ],
+        "per_user_candidate_counts_path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\baseline_reconstruction_diagnostic_v4\\results\\A_original_8\\per_user_candidate_counts_parquet",
+        "cutoff_margins": [
+          {
+            "user_id": "76561198011181634",
+            "rank20_score": 1.1507610870169502,
+            "rank21_score": 1.144607859675797,
+            "rank20_minus_rank21_margin": 0.006153227341153311,
+            "saved_rank20_score": 1.1507610870169502
+          },
+          {
+            "user_id": "76561198024021870",
+            "rank20_score": 0.7907384614655631,
+            "rank21_score": 0.7898402184818606,
+            "rank20_minus_rank21_margin": 0.0008982429837025574,
+            "saved_rank20_score": 0.790738461465563
+          },
+          {
+            "user_id": "76561198035384730",
+            "rank20_score": 1.326120773089126,
+            "rank21_score": 1.3171441459487696,
+            "rank20_minus_rank21_margin": 0.008976627140356408,
+            "saved_rank20_score": 1.326120773089126
+          }
+        ]
+      }
+    },
+    "B_original_16": {
+      "top20_ranked_parquet": {
+        "rows": 1000000,
+        "schema": "user_id: string\nrank: int32 not null\ncandidate_app_id: int64\nrecommendation_score: double\n-- schema metadata --\norg.apache.spark.version: '4.2.0'\norg.apache.spark.sql.parquet.row.metadata: '{\"type\":\"struct\",\"fields\":[{\"' + 278",
+        "null_counts": {
+          "user_id": 0,
+          "rank": 0,
+          "candidate_app_id": 0,
+          "recommendation_score": 0
+        }
+      },
+      "top25_ranked_parquet": {
+        "rows": 1250000,
+        "schema": "user_id: string\nrank: int32 not null\ncandidate_app_id: int64\nrecommendation_score: double\n-- schema metadata --\norg.apache.spark.version: '4.2.0'\norg.apache.spark.sql.parquet.row.metadata: '{\"type\":\"struct\",\"fields\":[{\"' + 278",
+        "null_counts": {
+          "user_id": 0,
+          "rank": 0,
+          "candidate_app_id": 0,
+          "recommendation_score": 0
+        }
+      },
+      "history_pairs_parquet": {
+        "rows": 986490,
+        "schema": "user_id: string\napp_id: int32\n-- schema metadata --\norg.apache.spark.version: '4.2.0'\norg.apache.spark.sql.parquet.row.metadata: '{\"type\":\"struct\",\"fields\":[{\"' + 129"
+      },
+      "candidate_pairs_before_seen_parquet": {
+        "rows": 10746714,
+        "schema": "user_id: string\ncandidate_app_id: int64\n-- schema metadata --\norg.apache.spark.version: '4.2.0'\norg.apache.spark.sql.parquet.row.metadata: '{\"type\":\"struct\",\"fields\":[{\"' + 136"
+      },
+      "candidate_pairs_after_seen_parquet": {
+        "rows": 9836175,
+        "schema": "user_id: string\ncandidate_app_id: int64\n-- schema metadata --\norg.apache.spark.version: '4.2.0'\norg.apache.spark.sql.parquet.row.metadata: '{\"type\":\"struct\",\"fields\":[{\"' + 136"
+      },
+      "all_candidate_scores_for_mismatched_users_parquet": {
+        "rows": 893,
+        "schema": "user_id: string\ncandidate_app_id: int64\nrecommendation_score: double\n-- schema metadata --\norg.apache.spark.version: '4.2.0'\norg.apache.spark.sql.parquet.row.metadata: '{\"type\":\"struct\",\"fields\":[{\"' + 214"
+      },
+      "saved_vs_regenerated_mismatches_parquet": {
+        "rows": 6,
+        "schema": "user_id: string\nrank: int32\nsaved_app_id: int64\nsaved_score: double\nregenerated_app_id: int64\nregenerated_score: double\nscore_delta_regenerated_minus_saved: double\n-- schema metadata --\norg.apache.spark.version: '4.2.0'\norg.apache.spark.sql.parquet.row.metadata: '{\"type\":\"struct\",\"fields\":[{\"' + 506",
+        "null_counts": {
+          "user_id": 0,
+          "rank": 0,
+          "saved_app_id": 0,
+          "saved_score": 0,
+          "regenerated_app_id": 0,
+          "regenerated_score": 0,
+          "score_delta_regenerated_minus_saved": 0
+        }
+      },
+      "cutoff_margins_for_mismatched_users_parquet": {
+        "rows": 3,
+        "schema": "user_id: string\nrank20_score: double\nrank21_score: double\nrank20_minus_rank21_margin: double\nsaved_rank20_score: double\n-- schema metadata --\norg.apache.spark.version: '4.2.0'\norg.apache.spark.sql.parquet.row.metadata: '{\"type\":\"struct\",\"fields\":[{\"' + 364",
+        "null_counts": {
+          "user_id": 0,
+          "rank20_score": 0,
+          "rank21_score": 0,
+          "rank20_minus_rank21_margin": 0,
+          "saved_rank20_score": 0
+        }
+      },
+      "per_user_candidate_counts_parquet": {
+        "rows": 50000,
+        "schema": "user_id: string\npre_seen_candidate_count: int64 not null\nfiltered_candidate_count: int64 not null\n-- schema metadata --\norg.apache.spark.version: '4.2.0'\norg.apache.spark.sql.parquet.row.metadata: '{\"type\":\"struct\",\"fields\":[{\"' + 226",
+        "null_counts": {
+          "user_id": 0,
+          "pre_seen_candidate_count": 0,
+          "filtered_candidate_count": 0
+        },
+        "candidate_distribution": {
+          "pre_seen_candidate_count": {
+            "min": 51,
+            "p50": 144.0,
+            "p95": 639.0,
+            "max": 2147,
+            "zero_users": 0
+          },
+          "filtered_candidate_count": {
+            "min": 46,
+            "p50": 136.0,
+            "p95": 575.0,
+            "max": 1426,
+            "zero_users": 0
+          }
+        }
+      },
+      "regenerated_edges_parquet": {
+        "rows": 125062,
+        "schema": "source_app_id: int32\ncandidate_app_id: int32\nshared_users: int64 not null\nco_purchase_score: double\nneighbor_rank: int32 not null\n-- schema metadata --\norg.apache.spark.version: '4.2.0'\norg.apache.spark.sql.parquet.row.metadata: '{\"type\":\"struct\",\"fields\":[{\"' + 363"
+      },
+      "pair_scores_31110_31120_for_mismatch_users": [
+        {
+          "user_id": "76561198011181634",
+          "candidate_app_id": 31110,
+          "recommendation_score": 1.1642758581467523
+        },
+        {
+          "user_id": "76561198011181634",
+          "candidate_app_id": 31120,
+          "recommendation_score": 1.1642758581467523
+        },
+        {
+          "user_id": "76561198024021870",
+          "candidate_app_id": 31110,
+          "recommendation_score": 1.3897612311675605
+        },
+        {
+          "user_id": "76561198024021870",
+          "candidate_app_id": 31120,
+          "recommendation_score": 1.3897612311675607
+        },
+        {
+          "user_id": "76561198035384730",
+          "candidate_app_id": 31110,
+          "recommendation_score": 1.3897612311675607
+        },
+        {
+          "user_id": "76561198035384730",
+          "candidate_app_id": 31120,
+          "recommendation_score": 1.3897612311675605
+        }
+      ],
+      "mismatches": {
+        "variant": "B_original_16",
+        "mismatched_user_rank_rows": 6,
+        "affected_users": 3,
+        "mismatch_rows": [
+          {
+            "user_id": "76561198011181634",
+            "rank": 15,
+            "saved_app_id": 31120,
+            "saved_score": 1.1642758581467525,
+            "regenerated_app_id": 31110,
+            "regenerated_score": 1.1642758581467523,
+            "score_delta_regenerated_minus_saved": -2.220446049250313e-16
+          },
+          {
+            "user_id": "76561198011181634",
+            "rank": 16,
+            "saved_app_id": 31110,
+            "saved_score": 1.1642758581467523,
+            "regenerated_app_id": 31120,
+            "regenerated_score": 1.1642758581467523,
+            "score_delta_regenerated_minus_saved": 0.0
+          },
+          {
+            "user_id": "76561198024021870",
+            "rank": 8,
+            "saved_app_id": 31110,
+            "saved_score": 1.3897612311675607,
+            "regenerated_app_id": 31120,
+            "regenerated_score": 1.3897612311675607,
+            "score_delta_regenerated_minus_saved": 0.0
+          },
+          {
+            "user_id": "76561198024021870",
+            "rank": 9,
+            "saved_app_id": 31120,
+            "saved_score": 1.3897612311675607,
+            "regenerated_app_id": 31110,
+            "regenerated_score": 1.3897612311675605,
+            "score_delta_regenerated_minus_saved": -2.220446049250313e-16
+          },
+          {
+            "user_id": "76561198035384730",
+            "rank": 12,
+            "saved_app_id": 31120,
+            "saved_score": 1.3897612311675607,
+            "regenerated_app_id": 31110,
+            "regenerated_score": 1.3897612311675607,
+            "score_delta_regenerated_minus_saved": 0.0
+          },
+          {
+            "user_id": "76561198035384730",
+            "rank": 13,
+            "saved_app_id": 31110,
+            "saved_score": 1.3897612311675605,
+            "regenerated_app_id": 31120,
+            "regenerated_score": 1.3897612311675605,
+            "score_delta_regenerated_minus_saved": 0.0
+          }
+        ],
+        "per_user_candidate_counts_path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\baseline_reconstruction_diagnostic_v4\\results\\B_original_16\\per_user_candidate_counts_parquet",
+        "cutoff_margins": [
+          {
+            "user_id": "76561198011181634",
+            "rank20_score": 1.1507610870169502,
+            "rank21_score": 1.144607859675797,
+            "rank20_minus_rank21_margin": 0.006153227341153311,
+            "saved_rank20_score": 1.1507610870169502
+          },
+          {
+            "user_id": "76561198024021870",
+            "rank20_score": 0.7907384614655631,
+            "rank21_score": 0.7898402184818606,
+            "rank20_minus_rank21_margin": 0.0008982429837025574,
+            "saved_rank20_score": 0.790738461465563
+          },
+          {
+            "user_id": "76561198035384730",
+            "rank20_score": 1.326120773089126,
+            "rank21_score": 1.3171441459487696,
+            "rank20_minus_rank21_margin": 0.008976627140356408,
+            "saved_rank20_score": 1.326120773089126
+          }
+        ]
+      }
+    },
+    "C_stage_a_preflight_16": {
+      "top20_ranked_parquet": {
+        "rows": 1000000,
+        "schema": "user_id: string\nrank: int32 not null\ncandidate_app_id: int64\nrecommendation_score: double\n-- schema metadata --\norg.apache.spark.version: '4.2.0'\norg.apache.spark.sql.parquet.row.metadata: '{\"type\":\"struct\",\"fields\":[{\"' + 278",
+        "null_counts": {
+          "user_id": 0,
+          "rank": 0,
+          "candidate_app_id": 0,
+          "recommendation_score": 0
+        }
+      },
+      "top25_ranked_parquet": {
+        "rows": 1250000,
+        "schema": "user_id: string\nrank: int32 not null\ncandidate_app_id: int64\nrecommendation_score: double\n-- schema metadata --\norg.apache.spark.version: '4.2.0'\norg.apache.spark.sql.parquet.row.metadata: '{\"type\":\"struct\",\"fields\":[{\"' + 278",
+        "null_counts": {
+          "user_id": 0,
+          "rank": 0,
+          "candidate_app_id": 0,
+          "recommendation_score": 0
+        }
+      },
+      "history_pairs_parquet": {
+        "rows": 986490,
+        "schema": "user_id: string\napp_id: int64\n-- schema metadata --\norg.apache.spark.version: '4.2.0'\norg.apache.spark.sql.parquet.row.metadata: '{\"type\":\"struct\",\"fields\":[{\"' + 126"
+      },
+      "candidate_pairs_before_seen_parquet": {
+        "rows": 10746714,
+        "schema": "user_id: string\ncandidate_app_id: int64\n-- schema metadata --\norg.apache.spark.version: '4.2.0'\norg.apache.spark.sql.parquet.row.metadata: '{\"type\":\"struct\",\"fields\":[{\"' + 136"
+      },
+      "candidate_pairs_after_seen_parquet": {
+        "rows": 9836175,
+        "schema": "user_id: string\ncandidate_app_id: int64\n-- schema metadata --\norg.apache.spark.version: '4.2.0'\norg.apache.spark.sql.parquet.row.metadata: '{\"type\":\"struct\",\"fields\":[{\"' + 136"
+      },
+      "all_candidate_scores_for_mismatched_users_parquet": {
+        "rows": 1099,
+        "schema": "user_id: string\ncandidate_app_id: int64\nrecommendation_score: double\n-- schema metadata --\norg.apache.spark.version: '4.2.0'\norg.apache.spark.sql.parquet.row.metadata: '{\"type\":\"struct\",\"fields\":[{\"' + 214"
+      },
+      "saved_vs_regenerated_mismatches_parquet": {
+        "rows": 10,
+        "schema": "user_id: string\nrank: int32\nsaved_app_id: int64\nsaved_score: double\nregenerated_app_id: int64\nregenerated_score: double\nscore_delta_regenerated_minus_saved: double\n-- schema metadata --\norg.apache.spark.version: '4.2.0'\norg.apache.spark.sql.parquet.row.metadata: '{\"type\":\"struct\",\"fields\":[{\"' + 506",
+        "null_counts": {
+          "user_id": 0,
+          "rank": 0,
+          "saved_app_id": 0,
+          "saved_score": 0,
+          "regenerated_app_id": 0,
+          "regenerated_score": 0,
+          "score_delta_regenerated_minus_saved": 0
+        }
+      },
+      "cutoff_margins_for_mismatched_users_parquet": {
+        "rows": 5,
+        "schema": "user_id: string\nrank20_score: double\nrank21_score: double\nrank20_minus_rank21_margin: double\nsaved_rank20_score: double\n-- schema metadata --\norg.apache.spark.version: '4.2.0'\norg.apache.spark.sql.parquet.row.metadata: '{\"type\":\"struct\",\"fields\":[{\"' + 364",
+        "null_counts": {
+          "user_id": 0,
+          "rank20_score": 0,
+          "rank21_score": 0,
+          "rank20_minus_rank21_margin": 0,
+          "saved_rank20_score": 0
+        }
+      },
+      "per_user_candidate_counts_parquet": {
+        "rows": 50000,
+        "schema": "user_id: string\npre_seen_candidate_count: int64 not null\nfiltered_candidate_count: int64 not null\n-- schema metadata --\norg.apache.spark.version: '4.2.0'\norg.apache.spark.sql.parquet.row.metadata: '{\"type\":\"struct\",\"fields\":[{\"' + 226",
+        "null_counts": {
+          "user_id": 0,
+          "pre_seen_candidate_count": 0,
+          "filtered_candidate_count": 0
+        },
+        "candidate_distribution": {
+          "pre_seen_candidate_count": {
+            "min": 51,
+            "p50": 144.0,
+            "p95": 639.0,
+            "max": 2147,
+            "zero_users": 0
+          },
+          "filtered_candidate_count": {
+            "min": 46,
+            "p50": 136.0,
+            "p95": 575.0,
+            "max": 1426,
+            "zero_users": 0
+          }
+        }
+      },
+      "pair_scores_31110_31120_for_mismatch_users": [
+        {
+          "user_id": "76561198011181634",
+          "candidate_app_id": 31110,
+          "recommendation_score": 1.1642758581467523
+        },
+        {
+          "user_id": "76561198011181634",
+          "candidate_app_id": 31120,
+          "recommendation_score": 1.1642758581467523
+        },
+        {
+          "user_id": "76561198024021870",
+          "candidate_app_id": 31110,
+          "recommendation_score": 1.3897612311675605
+        },
+        {
+          "user_id": "76561198024021870",
+          "candidate_app_id": 31120,
+          "recommendation_score": 1.3897612311675607
+        },
+        {
+          "user_id": "76561198031040662",
+          "candidate_app_id": 31110,
+          "recommendation_score": 1.3897612311675607
+        },
+        {
+          "user_id": "76561198031040662",
+          "candidate_app_id": 31120,
+          "recommendation_score": 1.3897612311675607
+        },
+        {
+          "user_id": "76561198034814358",
+          "candidate_app_id": 31110,
+          "recommendation_score": 1.0421767933736314
+        },
+        {
+          "user_id": "76561198034814358",
+          "candidate_app_id": 31120,
+          "recommendation_score": 1.0421767933736317
+        },
+        {
+          "user_id": "76561198037750005",
+          "candidate_app_id": 31110,
+          "recommendation_score": 1.3897612311675607
+        },
+        {
+          "user_id": "76561198037750005",
+          "candidate_app_id": 31120,
+          "recommendation_score": 1.3897612311675605
+        }
+      ],
+      "mismatches": {
+        "variant": "C_stage_a_preflight_16",
+        "mismatched_user_rank_rows": 10,
+        "affected_users": 5,
+        "mismatch_rows": [
+          {
+            "user_id": "76561198011181634",
+            "rank": 15,
+            "saved_app_id": 31120,
+            "saved_score": 1.1642758581467525,
+            "regenerated_app_id": 31110,
+            "regenerated_score": 1.1642758581467523,
+            "score_delta_regenerated_minus_saved": -2.220446049250313e-16
+          },
+          {
+            "user_id": "76561198011181634",
+            "rank": 16,
+            "saved_app_id": 31110,
+            "saved_score": 1.1642758581467523,
+            "regenerated_app_id": 31120,
+            "regenerated_score": 1.1642758581467523,
+            "score_delta_regenerated_minus_saved": 0.0
+          },
+          {
+            "user_id": "76561198024021870",
+            "rank": 8,
+            "saved_app_id": 31110,
+            "saved_score": 1.3897612311675607,
+            "regenerated_app_id": 31120,
+            "regenerated_score": 1.3897612311675607,
+            "score_delta_regenerated_minus_saved": 0.0
+          },
+          {
+            "user_id": "76561198024021870",
+            "rank": 9,
+            "saved_app_id": 31120,
+            "saved_score": 1.3897612311675607,
+            "regenerated_app_id": 31110,
+            "regenerated_score": 1.3897612311675605,
+            "score_delta_regenerated_minus_saved": -2.220446049250313e-16
+          },
+          {
+            "user_id": "76561198031040662",
+            "rank": 4,
+            "saved_app_id": 31120,
+            "saved_score": 1.3897612311675607,
+            "regenerated_app_id": 31110,
+            "regenerated_score": 1.3897612311675607,
+            "score_delta_regenerated_minus_saved": 0.0
+          },
+          {
+            "user_id": "76561198031040662",
+            "rank": 5,
+            "saved_app_id": 31110,
+            "saved_score": 1.3897612311675605,
+            "regenerated_app_id": 31120,
+            "regenerated_score": 1.3897612311675607,
+            "score_delta_regenerated_minus_saved": 2.220446049250313e-16
+          },
+          {
+            "user_id": "76561198034814358",
+            "rank": 5,
+            "saved_app_id": 31110,
+            "saved_score": 1.0421767933736317,
+            "regenerated_app_id": 31120,
+            "regenerated_score": 1.0421767933736317,
+            "score_delta_regenerated_minus_saved": 0.0
+          },
+          {
+            "user_id": "76561198034814358",
+            "rank": 6,
+            "saved_app_id": 31120,
+            "saved_score": 1.0421767933736317,
+            "regenerated_app_id": 31110,
+            "regenerated_score": 1.0421767933736314,
+            "score_delta_regenerated_minus_saved": -2.220446049250313e-16
+          },
+          {
+            "user_id": "76561198037750005",
+            "rank": 7,
+            "saved_app_id": 31120,
+            "saved_score": 1.3897612311675607,
+            "regenerated_app_id": 31110,
+            "regenerated_score": 1.3897612311675607,
+            "score_delta_regenerated_minus_saved": 0.0
+          },
+          {
+            "user_id": "76561198037750005",
+            "rank": 8,
+            "saved_app_id": 31110,
+            "saved_score": 1.3897612311675605,
+            "regenerated_app_id": 31120,
+            "regenerated_score": 1.3897612311675605,
+            "score_delta_regenerated_minus_saved": 0.0
+          }
+        ],
+        "per_user_candidate_counts_path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\baseline_reconstruction_diagnostic_v4\\results\\C_stage_a_preflight_16\\per_user_candidate_counts_parquet",
+        "cutoff_margins": [
+          {
+            "user_id": "76561198011181634",
+            "rank20_score": 1.1507610870169502,
+            "rank21_score": 1.144607859675797,
+            "rank20_minus_rank21_margin": 0.006153227341153311,
+            "saved_rank20_score": 1.1507610870169502
+          },
+          {
+            "user_id": "76561198024021870",
+            "rank20_score": 0.7907384614655631,
+            "rank21_score": 0.7898402184818606,
+            "rank20_minus_rank21_margin": 0.0008982429837025574,
+            "saved_rank20_score": 0.790738461465563
+          },
+          {
+            "user_id": "76561198031040662",
+            "rank20_score": 0.6302100307157497,
+            "rank21_score": 0.6119028088966358,
+            "rank20_minus_rank21_margin": 0.018307221819113817,
+            "saved_rank20_score": 0.6302100307157497
+          },
+          {
+            "user_id": "76561198034814358",
+            "rank20_score": 0.4126685354873485,
+            "rank21_score": 0.4101616855163558,
+            "rank20_minus_rank21_margin": 0.0025068499709927083,
+            "saved_rank20_score": 0.4126685354873485
+          },
+          {
+            "user_id": "76561198037750005",
+            "rank20_score": 1.2553636267344728,
+            "rank21_score": 1.2441467992085793,
+            "rank20_minus_rank21_margin": 0.01121682752589348,
+            "saved_rank20_score": 1.2553636267344728
+          }
+        ]
+      }
+    }
+  },
+  "saved_recommendation_rows": 1000000,
+  "test_parser_check": {
+    "original_parser": {
+      "raw_interactions": 116314,
+      "after_known_overlap_exclusion": 116313,
+      "users": 50000,
+      "overlap_rows": 1
+    },
+    "stage_a_parser": {
+      "game_time_game_only_users": 0,
+      "game_time_only_users": 0,
+      "duplicate_user_lines": 0,
+      "game_time_array_mismatches": 0,
+      "users": 50000,
+      "pairs": 116314
+    },
+    "user_set": {
+      "comparison": "original vs Stage A test user sets",
+      "left_rows": 50000,
+      "right_rows": 50000,
+      "left_only": 0,
+      "right_only": 0,
+      "exact_match": true
+    },
+    "pair_set": {
+      "comparison": "original vs Stage A parsed raw test pairs",
+      "left_rows": 116314,
+      "right_rows": 116314,
+      "left_only": 0,
+      "right_only": 0,
+      "exact_match": true
+    }
+  },
+  "edge_checks": {
+    "saved_vs_graph": {
+      "variant": "C configured directed graph vs saved shared-audience edges",
+      "reference_rows": 125062,
+      "candidate_rows": 125062,
+      "reference_duplicate_pairs": 0,
+      "candidate_duplicate_pairs": 0,
+      "reference_only_pairs": 0,
+      "candidate_only_pairs": 0,
+      "shared_user_count_differences": 0,
+      "weight_differences": 0,
+      "max_absolute_weight_difference": 0.0,
+      "neighbor_rank_differences": 0,
+      "passed": true
+    },
+    "A": {
+      "variant": "A_original_8",
+      "reference_rows": 125062,
+      "candidate_rows": 125062,
+      "reference_duplicate_pairs": 0,
+      "candidate_duplicate_pairs": 0,
+      "reference_only_pairs": 0,
+      "candidate_only_pairs": 0,
+      "shared_user_count_differences": 0,
+      "weight_differences": 0,
+      "max_absolute_weight_difference": 0.0,
+      "neighbor_rank_differences": 0,
+      "passed": true
+    },
+    "B": {
+      "variant": "B_original_16",
+      "reference_rows": 125062,
+      "candidate_rows": 125062,
+      "reference_duplicate_pairs": 0,
+      "candidate_duplicate_pairs": 0,
+      "reference_only_pairs": 0,
+      "candidate_only_pairs": 0,
+      "shared_user_count_differences": 0,
+      "weight_differences": 0,
+      "max_absolute_weight_difference": 0.0,
+      "neighbor_rank_differences": 0,
+      "passed": true
+    }
+  },
+  "cross_variant_checks": {
+    "histories": [
+      {
+        "comparison": "A_original_8 vs B_original_16 histories",
+        "left_rows": 986490,
+        "right_rows": 986490,
+        "left_only": 0,
+        "right_only": 0,
+        "exact_match": true
+      },
+      {
+        "comparison": "A_original_8 vs C_stage_a_preflight_16 histories",
+        "left_rows": 986490,
+        "right_rows": 986490,
+        "left_only": 0,
+        "right_only": 0,
+        "exact_match": true
+      }
+    ],
+    "candidate_pairs_before_seen": [
+      {
+        "comparison": "A_original_8 vs B_original_16 pre-seen candidates",
+        "left_rows": 10746714,
+        "right_rows": 10746714,
+        "left_only": 0,
+        "right_only": 0,
+        "exact_match": true
+      },
+      {
+        "comparison": "A_original_8 vs C_stage_a_preflight_16 pre-seen candidates",
+        "left_rows": 10746714,
+        "right_rows": 10746714,
+        "left_only": 0,
+        "right_only": 0,
+        "exact_match": true
+      }
+    ],
+    "candidate_pairs_after_seen": [
+      {
+        "comparison": "A_original_8 vs B_original_16 filtered candidates",
+        "left_rows": 9836175,
+        "right_rows": 9836175,
+        "left_only": 0,
+        "right_only": 0,
+        "exact_match": true
+      },
+      {
+        "comparison": "A_original_8 vs C_stage_a_preflight_16 filtered candidates",
+        "left_rows": 9836175,
+        "right_rows": 9836175,
+        "left_only": 0,
+        "right_only": 0,
+        "exact_match": true
+      }
+    ],
+    "scores_after_seen": [
+      {
+        "comparison": "A_original_8 vs B_original_16 candidate scores",
+        "common_pairs": 9836175,
+        "exact_score_differences": 0,
+        "max_absolute_score_difference": 0.0
+      },
+      {
+        "comparison": "A_original_8 vs C_stage_a_preflight_16 candidate scores",
+        "common_pairs": 9836175,
+        "exact_score_differences": 1425463,
+        "max_absolute_score_difference": 7.105427357601002e-15
+      }
+    ]
+  },
+  "saved_competing_item_scores": [
+    {
+      "user_id": "76561198011181634",
+      "rank": 15,
+      "app_id": 31120,
+      "recommendation_score": 1.1642758581467525
+    },
+    {
+      "user_id": "76561198011181634",
+      "rank": 16,
+      "app_id": 31110,
+      "recommendation_score": 1.1642758581467523
+    },
+    {
+      "user_id": "76561198024021870",
+      "rank": 8,
+      "app_id": 31110,
+      "recommendation_score": 1.3897612311675607
+    },
+    {
+      "user_id": "76561198024021870",
+      "rank": 9,
+      "app_id": 31120,
+      "recommendation_score": 1.3897612311675607
+    },
+    {
+      "user_id": "76561198031040662",
+      "rank": 4,
+      "app_id": 31120,
+      "recommendation_score": 1.3897612311675607
+    },
+    {
+      "user_id": "76561198031040662",
+      "rank": 5,
+      "app_id": 31110,
+      "recommendation_score": 1.3897612311675605
+    },
+    {
+      "user_id": "76561198034814358",
+      "rank": 5,
+      "app_id": 31110,
+      "recommendation_score": 1.0421767933736317
+    },
+    {
+      "user_id": "76561198034814358",
+      "rank": 6,
+      "app_id": 31120,
+      "recommendation_score": 1.0421767933736317
+    },
+    {
+      "user_id": "76561198035384730",
+      "rank": 12,
+      "app_id": 31120,
+      "recommendation_score": 1.3897612311675607
+    },
+    {
+      "user_id": "76561198035384730",
+      "rank": 13,
+      "app_id": 31110,
+      "recommendation_score": 1.3897612311675605
+    },
+    {
+      "user_id": "76561198037750005",
+      "rank": 7,
+      "app_id": 31120,
+      "recommendation_score": 1.3897612311675607
+    },
+    {
+      "user_id": "76561198037750005",
+      "rank": 8,
+      "app_id": 31110,
+      "recommendation_score": 1.3897612311675605
+    }
+  ]
+}

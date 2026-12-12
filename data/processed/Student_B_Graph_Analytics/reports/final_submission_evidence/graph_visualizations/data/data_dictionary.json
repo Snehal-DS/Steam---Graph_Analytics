@@ -1,0 +1,391 @@
+{
+  "formats": {
+    "*_full.json.gz": "Complete source graph in a compact gzip-compressed JSON document; all source vertices and edges retained.",
+    "*_visualization_subset.json": "Explicit induced subgraph; omitted counts are included and full graph exports remain available."
+  },
+  "graph_fields": {
+    "metadata_vertices": [
+      {
+        "name": "id",
+        "type": "string"
+      },
+      {
+        "name": "vertex_type",
+        "type": "string"
+      },
+      {
+        "name": "label",
+        "type": "string"
+      },
+      {
+        "name": "app_id",
+        "type": "int64"
+      }
+    ],
+    "metadata_edges": [
+      {
+        "name": "src",
+        "type": "string"
+      },
+      {
+        "name": "dst",
+        "type": "string"
+      },
+      {
+        "name": "relationship",
+        "type": "string"
+      }
+    ],
+    "behavioral_vertices": [
+      {
+        "name": "id",
+        "type": "string"
+      },
+      {
+        "name": "vertex_type",
+        "type": "string"
+      },
+      {
+        "name": "label",
+        "type": "string"
+      },
+      {
+        "name": "app_id",
+        "type": "int64"
+      }
+    ],
+    "behavioral_edges": [
+      {
+        "name": "src",
+        "type": "string"
+      },
+      {
+        "name": "dst",
+        "type": "string"
+      },
+      {
+        "name": "weight",
+        "type": "double"
+      },
+      {
+        "name": "src_app_id",
+        "type": "int64"
+      },
+      {
+        "name": "dst_app_id",
+        "type": "int64"
+      },
+      {
+        "name": "is_reverse_synthesized",
+        "type": "bool"
+      },
+      {
+        "name": "source_rank",
+        "type": "int32"
+      }
+    ],
+    "reciprocal_vertices": [
+      {
+        "name": "id",
+        "type": "string"
+      },
+      {
+        "name": "vertex_type",
+        "type": "string"
+      },
+      {
+        "name": "label",
+        "type": "string"
+      },
+      {
+        "name": "app_id",
+        "type": "int64"
+      }
+    ],
+    "reciprocal_edges": [
+      {
+        "name": "src",
+        "type": "string"
+      },
+      {
+        "name": "dst",
+        "type": "string"
+      },
+      {
+        "name": "weight",
+        "type": "double"
+      },
+      {
+        "name": "src_app_id",
+        "type": "int64"
+      },
+      {
+        "name": "dst_app_id",
+        "type": "int64"
+      },
+      {
+        "name": "is_reverse_synthesized",
+        "type": "bool"
+      },
+      {
+        "name": "source_rank",
+        "type": "int32"
+      }
+    ]
+  },
+  "analysis_fields": {
+    "behavioral": {
+      "in_degree": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "inDegree",
+          "type": "int64"
+        }
+      ],
+      "out_degree": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "outDegree",
+          "type": "int64"
+        }
+      ],
+      "pagerank": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "vertex_type",
+          "type": "string"
+        },
+        {
+          "name": "vertex_name",
+          "type": "string"
+        },
+        {
+          "name": "app_id",
+          "type": "int64"
+        },
+        {
+          "name": "pagerank",
+          "type": "double"
+        }
+      ],
+      "community": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "vertex_type",
+          "type": "string"
+        },
+        {
+          "name": "vertex_name",
+          "type": "string"
+        },
+        {
+          "name": "app_id",
+          "type": "int64"
+        },
+        {
+          "name": "label",
+          "type": "int64"
+        }
+      ],
+      "weighted_in_degree": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "weighted_in_degree",
+          "type": "double"
+        }
+      ],
+      "weighted_out_degree": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "weighted_out_degree",
+          "type": "double"
+        }
+      ]
+    },
+    "reciprocal_behavioral": {
+      "in_degree": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "inDegree",
+          "type": "int64"
+        }
+      ],
+      "out_degree": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "outDegree",
+          "type": "int64"
+        }
+      ],
+      "pagerank": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "vertex_type",
+          "type": "string"
+        },
+        {
+          "name": "vertex_name",
+          "type": "string"
+        },
+        {
+          "name": "app_id",
+          "type": "int64"
+        },
+        {
+          "name": "pagerank",
+          "type": "double"
+        }
+      ],
+      "community": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "vertex_type",
+          "type": "string"
+        },
+        {
+          "name": "vertex_name",
+          "type": "string"
+        },
+        {
+          "name": "app_id",
+          "type": "int64"
+        },
+        {
+          "name": "label",
+          "type": "int64"
+        }
+      ],
+      "weighted_in_degree": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "weighted_in_degree",
+          "type": "double"
+        }
+      ],
+      "weighted_out_degree": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "weighted_out_degree",
+          "type": "double"
+        }
+      ]
+    },
+    "metadata": {
+      "in_degree": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "inDegree",
+          "type": "int64"
+        }
+      ],
+      "out_degree": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "outDegree",
+          "type": "int64"
+        }
+      ],
+      "pagerank": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "vertex_type",
+          "type": "string"
+        },
+        {
+          "name": "vertex_name",
+          "type": "string"
+        },
+        {
+          "name": "app_id",
+          "type": "int64"
+        },
+        {
+          "name": "pagerank",
+          "type": "double"
+        }
+      ],
+      "community": [
+        {
+          "name": "id",
+          "type": "string"
+        },
+        {
+          "name": "vertex_type",
+          "type": "string"
+        },
+        {
+          "name": "vertex_name",
+          "type": "string"
+        },
+        {
+          "name": "app_id",
+          "type": "int64"
+        },
+        {
+          "name": "label",
+          "type": "int64"
+        }
+      ]
+    }
+  },
+  "identifier_semantics": {
+    "id": "Saved graph vertex ID (game:<AppID>, genre:<hash>, or publisher:<hash>)",
+    "src/dst": "Saved directed edge endpoint IDs; edge direction is preserved",
+    "app_id": "Original AppID where supplied by source parquet"
+  },
+  "reverse_edge_semantics": "is_reverse_synthesized is present in behavioral edge Parquet. True marks a synthesized reverse row; source_rank remains as stored and is not reinterpreted.",
+  "community_semantics": "label is the saved GraphFrames label-propagation output, not a semantic category.",
+  "centrality_semantics": "pagerank is topology-based per saved GraphFrames reports. Degree fields retain source names; absent rows are null in the merged export.",
+  "recommendation_fields": [
+    "user_id",
+    "rank",
+    "candidate_app_id",
+    "logit",
+    "probability"
+  ]
+}

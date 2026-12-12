@@ -1,0 +1,11 @@
+Shared-audience recommendation baseline
+Formula: shared users / (users of game i + users of game j)
+Source: SCGRec paper, Equation 1.
+Training-user sample: deterministic hash sample, modulus 39
+Sampled users: 100302
+Sampled interactions: 2436484
+Top neighbors retained per source game: 50
+User recommendation score: sum of co-purchase scores from games in the user's training history.
+Previously played games are excluded from recommendations.
+Known overlapping train/test pair excluded from evaluation.
+The co-purchase audience counts are sample-based, not full-data counts.

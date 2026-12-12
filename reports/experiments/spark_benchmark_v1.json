@@ -1,0 +1,71 @@
+{
+  "spark_version": "4.2.0",
+  "master": "local[2]",
+  "driver_memory": "4g",
+  "shuffle_partitions": 8,
+  "system_specs": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "logical_cpus": 28,
+    "total_ram_gb": 15.73
+  },
+  "input_interactions": 95208806,
+  "dataframe_times_seconds": [
+    1.082506,
+    1.050876,
+    1.066287
+  ],
+  "sql_times_seconds": [
+    1.080956,
+    1.083227,
+    1.06238
+  ],
+  "dataframe_median_seconds": 1.066287,
+  "sql_median_seconds": 1.080956,
+  "faster_median": "DataFrame",
+  "median_ratio": 1.0138,
+  "records": [
+    {
+      "method": "DataFrame",
+      "run": 1,
+      "runtime_seconds": 1.082506,
+      "result_rows": 2675,
+      "result_equal": true
+    },
+    {
+      "method": "SQL",
+      "run": 1,
+      "runtime_seconds": 1.080956,
+      "result_rows": 2675,
+      "result_equal": true
+    },
+    {
+      "method": "SQL",
+      "run": 2,
+      "runtime_seconds": 1.083227,
+      "result_rows": 2675,
+      "result_equal": true
+    },
+    {
+      "method": "DataFrame",
+      "run": 2,
+      "runtime_seconds": 1.050876,
+      "result_rows": 2675,
+      "result_equal": true
+    },
+    {
+      "method": "DataFrame",
+      "run": 3,
+      "runtime_seconds": 1.066287,
+      "result_rows": 2675,
+      "result_equal": true
+    },
+    {
+      "method": "SQL",
+      "run": 3,
+      "runtime_seconds": 1.06238,
+      "result_rows": 2675,
+      "result_equal": true
+    }
+  ]
+}

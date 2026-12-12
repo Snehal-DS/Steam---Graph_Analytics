@@ -1,0 +1,84 @@
+{
+  "status": "RUNNING",
+  "created_utc": "2026-12-06T08:42:16.276487+00:00",
+  "config_path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\config\\stage_a_metadata_context_v1.json",
+  "output_dir": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\stage_a_metadata_context_v1",
+  "runtime_environment": {
+    "python": "3.13.7",
+    "spark": "4.2.0",
+    "java_home": "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot",
+    "os": "Windows-11-10.0.26300-SP0",
+    "master": "local[2]",
+    "driver_memory": "4g",
+    "shuffle_partitions": 16
+  },
+  "input_validation": {
+    "edge_equivalence": {
+      "baseline_edge_rows": 125062,
+      "directed_graph_edge_rows": 125062,
+      "baseline_duplicate_pairs": 0,
+      "graph_duplicate_pairs": 0,
+      "baseline_only_pairs": 0,
+      "graph_only_pairs": 0,
+      "weight_differences": 0,
+      "rank_differences": 0,
+      "max_absolute_weight_difference": 0.0,
+      "passed": true
+    },
+    "publisher_quality": {
+      "game_rows": 2238,
+      "null_arrays": 0,
+      "empty_arrays": 32,
+      "null_elements_inside_nonempty_arrays": 0,
+      "exploded_non_null_values": 2343,
+      "distinct_raw_strings": 688,
+      "blank_values": 0,
+      "comma_containing_values": 0,
+      "whitespace_padded_values": 0,
+      "control_character_values": 0,
+      "duplicate_values_within_game": 0,
+      "normalization": "preserve array value; trim and lowercase; namespace as publisher:<value>; never split on commas"
+    },
+    "split_integrity": {
+      "validation": {
+        "split": "validation",
+        "game_file": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\external\\scgrec\\steam_data\\valid_data\\valid_game.txt",
+        "time_file": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\external\\scgrec\\steam_data\\valid_data\\valid_time.txt",
+        "game_user_lines": 50000,
+        "time_user_lines": 50000,
+        "distinct_users": 50000,
+        "interaction_rows": 116314,
+        "distinct_games": 2110,
+        "array_length_mismatches": 0,
+        "invalid_app_ids": 0,
+        "duplicate_user_game_pairs": 0,
+        "user_mapping": "explicit first field; game/time joined by user_id; game IDs and play-time values paired by within-user array position",
+        "time_semantics": "play_time, not calendar timestamp"
+      },
+      "test": {
+        "split": "test",
+        "game_file": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\external\\scgrec\\steam_data\\test_data\\test_game.txt",
+        "time_file": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\external\\scgrec\\steam_data\\test_data\\test_time.txt",
+        "game_user_lines": 50000,
+        "time_user_lines": 50000,
+        "distinct_users": 50000,
+        "interaction_rows": 116314,
+        "distinct_games": 2115,
+        "array_length_mismatches": 0,
+        "invalid_app_ids": 0,
+        "duplicate_user_game_pairs": 0,
+        "user_mapping": "explicit first field; game/time joined by user_id; game IDs and play-time values paired by within-user array position",
+        "time_semantics": "play_time, not calendar timestamp"
+      },
+      "train_validation_overlapping_pairs": 0,
+      "train_test_overlapping_pairs": 1,
+      "excluded_known_test_pair": {
+        "user_id": "76561197973222695",
+        "app_id": 220
+      },
+      "validation_test_overlapping_pairs": 0,
+      "test_relevance_pairs_after_exclusion": 116313,
+      "validation_relevance_pairs_after_exclusion": 116314
+    }
+  }
+}

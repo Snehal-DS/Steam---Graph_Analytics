@@ -1,0 +1,13 @@
+SPARK DATAFRAME VS SQL VALIDATION
+================================
+
+summary_equal: True
+dataframe_only_rows: 0
+sql_only_rows: 0
+popularity_equal: True
+top20_equal: True
+
+Summary comparison:
+total_interactions: DataFrame=95208806, SQL=95208806, Equal=True
+distinct_users: DataFrame=3908744, SQL=3908744, Equal=True
+distinct_games: DataFrame=2675, SQL=2675, Equal=True

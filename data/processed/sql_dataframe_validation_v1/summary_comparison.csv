@@ -1,0 +1,4 @@
+metric,dataframe_value,sql_value,equal
+total_interactions,95208806,95208806,True
+distinct_users,3908744,3908744,True
+distinct_games,2675,2675,True

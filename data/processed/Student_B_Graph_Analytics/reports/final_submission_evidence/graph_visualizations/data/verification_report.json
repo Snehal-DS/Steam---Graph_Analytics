@@ -1,0 +1,700 @@
+{
+  "source_graphs": {
+    "behavioral": {
+      "graph_directory": "data/processed/Student_B_Graph_Analytics/behavioral_graph_v1",
+      "vertex_parquet": "data/processed/Student_B_Graph_Analytics/behavioral_graph_v1/vertices_parquet",
+      "edge_parquet": "data/processed/Student_B_Graph_Analytics/behavioral_graph_v1/edges_parquet",
+      "build_report": "data/processed/Student_B_Graph_Analytics/behavioral_graph_v1/behavioral_graph_build_report.json",
+      "analytics_report": "data/processed/Student_B_Graph_Analytics/behavioral_analytics_v5/graph_analytics_report.json",
+      "verification": {
+        "status": "PASS",
+        "vertex_count_parquet": 2527,
+        "vertex_count_report": 2527,
+        "edge_count_parquet": 125062,
+        "edge_count_report": 125062,
+        "unique_vertex_ids": 2527,
+        "unique_directed_edges": 125062,
+        "missing_edge_endpoints": 0,
+        "vertex_schema": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "vertex_type",
+            "type": "string"
+          },
+          {
+            "name": "label",
+            "type": "string"
+          },
+          {
+            "name": "app_id",
+            "type": "int64"
+          }
+        ],
+        "edge_schema": [
+          {
+            "name": "src",
+            "type": "string"
+          },
+          {
+            "name": "dst",
+            "type": "string"
+          },
+          {
+            "name": "weight",
+            "type": "double"
+          },
+          {
+            "name": "src_app_id",
+            "type": "int64"
+          },
+          {
+            "name": "dst_app_id",
+            "type": "int64"
+          },
+          {
+            "name": "is_reverse_synthesized",
+            "type": "bool"
+          },
+          {
+            "name": "source_rank",
+            "type": "int32"
+          }
+        ],
+        "analytics_vertex_count": 2527,
+        "analytics_edge_count": 125062,
+        "weight_min": 2.2899015342340278e-05,
+        "weight_max": 0.5,
+        "weight_mean": 0.08796826238411576,
+        "synthesized_reverse_edges_parquet": 0,
+        "synthesized_reverse_edges_report": 0,
+        "reverse_marker_field": "is_reverse_synthesized"
+      }
+    },
+    "reciprocal_behavioral": {
+      "graph_directory": "data/processed/Student_B_Graph_Analytics/behavioral_graph_reciprocal_v1",
+      "vertex_parquet": "data/processed/Student_B_Graph_Analytics/behavioral_graph_reciprocal_v1/vertices_parquet",
+      "edge_parquet": "data/processed/Student_B_Graph_Analytics/behavioral_graph_reciprocal_v1/edges_parquet",
+      "build_report": "data/processed/Student_B_Graph_Analytics/behavioral_graph_reciprocal_v1/behavioral_graph_build_report.json",
+      "analytics_report": "data/processed/Student_B_Graph_Analytics/behavioral_reciprocal_analytics_v1/graph_analytics_report.json",
+      "verification": {
+        "status": "PASS",
+        "vertex_count_parquet": 2527,
+        "vertex_count_report": 2527,
+        "edge_count_parquet": 199926,
+        "edge_count_report": 199926,
+        "unique_vertex_ids": 2527,
+        "unique_directed_edges": 199926,
+        "missing_edge_endpoints": 0,
+        "vertex_schema": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "vertex_type",
+            "type": "string"
+          },
+          {
+            "name": "label",
+            "type": "string"
+          },
+          {
+            "name": "app_id",
+            "type": "int64"
+          }
+        ],
+        "edge_schema": [
+          {
+            "name": "src",
+            "type": "string"
+          },
+          {
+            "name": "dst",
+            "type": "string"
+          },
+          {
+            "name": "weight",
+            "type": "double"
+          },
+          {
+            "name": "src_app_id",
+            "type": "int64"
+          },
+          {
+            "name": "dst_app_id",
+            "type": "int64"
+          },
+          {
+            "name": "is_reverse_synthesized",
+            "type": "bool"
+          },
+          {
+            "name": "source_rank",
+            "type": "int32"
+          }
+        ],
+        "analytics_vertex_count": 2527,
+        "analytics_edge_count": 199926,
+        "weight_min": 2.2899015342340278e-05,
+        "weight_max": 0.5,
+        "weight_mean": 0.07471862702081561,
+        "synthesized_reverse_edges_parquet": 74864,
+        "synthesized_reverse_edges_report": 74864,
+        "reverse_marker_field": "is_reverse_synthesized"
+      }
+    },
+    "metadata": {
+      "graph_directory": "data/processed/Student_B_Graph_Analytics/metadata_graph_v1",
+      "vertex_parquet": "data/processed/Student_B_Graph_Analytics/metadata_graph_v1/vertices_parquet",
+      "edge_parquet": "data/processed/Student_B_Graph_Analytics/metadata_graph_v1/edges_parquet",
+      "build_report": "data/processed/Student_B_Graph_Analytics/metadata_graph_v1/metadata_graph_build_report.json",
+      "analytics_report": "data/processed/Student_B_Graph_Analytics/metadata_analytics_v2/graph_analytics_report.json",
+      "verification": {
+        "status": "PASS",
+        "vertex_count_parquet": 2940,
+        "vertex_count_report": 2940,
+        "edge_count_parquet": 6185,
+        "edge_count_report": 6185,
+        "unique_vertex_ids": 2940,
+        "unique_directed_edges": 6185,
+        "missing_edge_endpoints": 0,
+        "vertex_schema": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "vertex_type",
+            "type": "string"
+          },
+          {
+            "name": "label",
+            "type": "string"
+          },
+          {
+            "name": "app_id",
+            "type": "int64"
+          }
+        ],
+        "edge_schema": [
+          {
+            "name": "src",
+            "type": "string"
+          },
+          {
+            "name": "dst",
+            "type": "string"
+          },
+          {
+            "name": "relationship",
+            "type": "string"
+          }
+        ],
+        "analytics_vertex_count": 2940,
+        "analytics_edge_count": 6185,
+        "relationship_counts_parquet": {
+          "has_genre": 3842,
+          "published_by": 2343
+        },
+        "relationship_counts_report": {
+          "has_genre": 3842,
+          "published_by": 2343
+        }
+      }
+    }
+  },
+  "analytics_rows": {
+    "behavioral": {
+      "in_degree": {
+        "path": "data/processed/Student_B_Graph_Analytics/behavioral_analytics_v5/in_degree_parquet",
+        "row_count": 2490,
+        "schema": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "inDegree",
+            "type": "int64"
+          }
+        ]
+      },
+      "out_degree": {
+        "path": "data/processed/Student_B_Graph_Analytics/behavioral_analytics_v5/out_degree_parquet",
+        "row_count": 2527,
+        "schema": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "outDegree",
+            "type": "int64"
+          }
+        ]
+      },
+      "pagerank": {
+        "path": "data/processed/Student_B_Graph_Analytics/behavioral_analytics_v5/pagerank_vertices_parquet",
+        "row_count": 2527,
+        "schema": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "vertex_type",
+            "type": "string"
+          },
+          {
+            "name": "vertex_name",
+            "type": "string"
+          },
+          {
+            "name": "app_id",
+            "type": "int64"
+          },
+          {
+            "name": "pagerank",
+            "type": "double"
+          }
+        ]
+      },
+      "community": {
+        "path": "data/processed/Student_B_Graph_Analytics/behavioral_analytics_v5/label_propagation_parquet",
+        "row_count": 2527,
+        "schema": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "vertex_type",
+            "type": "string"
+          },
+          {
+            "name": "vertex_name",
+            "type": "string"
+          },
+          {
+            "name": "app_id",
+            "type": "int64"
+          },
+          {
+            "name": "label",
+            "type": "int64"
+          }
+        ]
+      },
+      "weighted_in_degree": {
+        "path": "data/processed/Student_B_Graph_Analytics/behavioral_analytics_v5/weighted_in_degree_parquet",
+        "row_count": 2490,
+        "schema": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "weighted_in_degree",
+            "type": "double"
+          }
+        ]
+      },
+      "weighted_out_degree": {
+        "path": "data/processed/Student_B_Graph_Analytics/behavioral_analytics_v5/weighted_out_degree_parquet",
+        "row_count": 2527,
+        "schema": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "weighted_out_degree",
+            "type": "double"
+          }
+        ]
+      },
+      "community_rows": 2527
+    },
+    "reciprocal_behavioral": {
+      "in_degree": {
+        "path": "data/processed/Student_B_Graph_Analytics/behavioral_reciprocal_analytics_v1/in_degree_parquet",
+        "row_count": 2527,
+        "schema": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "inDegree",
+            "type": "int64"
+          }
+        ]
+      },
+      "out_degree": {
+        "path": "data/processed/Student_B_Graph_Analytics/behavioral_reciprocal_analytics_v1/out_degree_parquet",
+        "row_count": 2527,
+        "schema": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "outDegree",
+            "type": "int64"
+          }
+        ]
+      },
+      "pagerank": {
+        "path": "data/processed/Student_B_Graph_Analytics/behavioral_reciprocal_analytics_v1/pagerank_vertices_parquet",
+        "row_count": 2527,
+        "schema": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "vertex_type",
+            "type": "string"
+          },
+          {
+            "name": "vertex_name",
+            "type": "string"
+          },
+          {
+            "name": "app_id",
+            "type": "int64"
+          },
+          {
+            "name": "pagerank",
+            "type": "double"
+          }
+        ]
+      },
+      "community": {
+        "path": "data/processed/Student_B_Graph_Analytics/behavioral_reciprocal_analytics_v1/label_propagation_parquet",
+        "row_count": 2527,
+        "schema": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "vertex_type",
+            "type": "string"
+          },
+          {
+            "name": "vertex_name",
+            "type": "string"
+          },
+          {
+            "name": "app_id",
+            "type": "int64"
+          },
+          {
+            "name": "label",
+            "type": "int64"
+          }
+        ]
+      },
+      "weighted_in_degree": {
+        "path": "data/processed/Student_B_Graph_Analytics/behavioral_reciprocal_analytics_v1/weighted_in_degree_parquet",
+        "row_count": 2527,
+        "schema": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "weighted_in_degree",
+            "type": "double"
+          }
+        ]
+      },
+      "weighted_out_degree": {
+        "path": "data/processed/Student_B_Graph_Analytics/behavioral_reciprocal_analytics_v1/weighted_out_degree_parquet",
+        "row_count": 2527,
+        "schema": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "weighted_out_degree",
+            "type": "double"
+          }
+        ]
+      },
+      "community_rows": 2527
+    },
+    "metadata": {
+      "in_degree": {
+        "path": "data/processed/Student_B_Graph_Analytics/metadata_analytics_v2/in_degree_parquet",
+        "row_count": 702,
+        "schema": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "inDegree",
+            "type": "int64"
+          }
+        ]
+      },
+      "out_degree": {
+        "path": "data/processed/Student_B_Graph_Analytics/metadata_analytics_v2/out_degree_parquet",
+        "row_count": 2236,
+        "schema": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "outDegree",
+            "type": "int64"
+          }
+        ]
+      },
+      "pagerank": {
+        "path": "data/processed/Student_B_Graph_Analytics/metadata_analytics_v2/pagerank_vertices_parquet",
+        "row_count": 2940,
+        "schema": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "vertex_type",
+            "type": "string"
+          },
+          {
+            "name": "vertex_name",
+            "type": "string"
+          },
+          {
+            "name": "app_id",
+            "type": "int64"
+          },
+          {
+            "name": "pagerank",
+            "type": "double"
+          }
+        ]
+      },
+      "community": {
+        "path": "data/processed/Student_B_Graph_Analytics/metadata_analytics_v2/label_propagation_parquet",
+        "row_count": 2940,
+        "schema": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "name": "vertex_type",
+            "type": "string"
+          },
+          {
+            "name": "vertex_name",
+            "type": "string"
+          },
+          {
+            "name": "app_id",
+            "type": "int64"
+          },
+          {
+            "name": "label",
+            "type": "int64"
+          }
+        ]
+      },
+      "community_rows": 2940
+    }
+  },
+  "reverse_edge_identification": {
+    "field": "is_reverse_synthesized",
+    "present_in_source_edge_schema": true,
+    "verified_counts": {
+      "behavioral": 0,
+      "reciprocal_behavioral": 74864
+    }
+  },
+  "recommendation_examples": {
+    "available": true,
+    "source_rows": 1000000,
+    "source_users": 50000,
+    "exported_users": 5,
+    "selected_alpha": 0.6
+  },
+  "subset_limit_per_graph": 150,
+  "visualization_subsets": {
+    "behavioral": {
+      "file": "behavioral_graph_visualization_subset.json",
+      "subset_counts": {
+        "vertices": 150,
+        "edges": 5046
+      },
+      "omitted_counts": {
+        "vertices": 2377,
+        "edges": 120016
+      },
+      "seed_vertex_ids": [
+        "game:40800",
+        "game:3830",
+        "game:35700",
+        "game:26800",
+        "game:200900",
+        "game:107100",
+        "game:46520",
+        "game:16710",
+        "game:41800",
+        "game:46440",
+        "game:94200",
+        "game:63710",
+        "game:99700",
+        "game:204060",
+        "game:26500",
+        "game:26900",
+        "game:41500",
+        "game:107200",
+        "game:46700",
+        "game:113200",
+        "game:20820",
+        "game:22000",
+        "game:57300",
+        "game:40700",
+        "game:70300"
+      ]
+    },
+    "reciprocal_behavioral": {
+      "file": "reciprocal_behavioral_graph_visualization_subset.json",
+      "subset_counts": {
+        "vertices": 150,
+        "edges": 4406
+      },
+      "omitted_counts": {
+        "vertices": 2377,
+        "edges": 195520
+      },
+      "seed_vertex_ids": [
+        "game:46520",
+        "game:16710",
+        "game:46850",
+        "game:11370",
+        "game:23460",
+        "game:36270",
+        "game:36280",
+        "game:36290",
+        "game:34630",
+        "game:34640",
+        "game:46550",
+        "game:46400",
+        "game:65080",
+        "game:34650",
+        "game:46450",
+        "game:211440",
+        "game:58230",
+        "game:6910",
+        "game:4500",
+        "game:12810",
+        "game:10120",
+        "game:46250",
+        "game:201570",
+        "game:46440",
+        "game:46410"
+      ]
+    },
+    "metadata": {
+      "file": "metadata_graph_visualization_subset.json",
+      "subset_counts": {
+        "vertices": 150,
+        "edges": 255
+      },
+      "omitted_counts": {
+        "vertices": 2790,
+        "edges": 5930
+      },
+      "seed_vertex_ids": [
+        "genre:bd938c688f49b77c7fc537c6b9222e2c97ebddd63076b87f2feaec66fb9c05d0",
+        "genre:edb945ceb76842650f31c6a9aca3738c8b279d26215c172000dbb359d1122565",
+        "genre:73dff70e25ad51ca765a584eef93a1cd909527e2ef4860e0b12f0a7e7ae1979a",
+        "genre:47360b8c5f58c5ba04c8ce848545342c0490cfab23ce9f50e16e40b1df254ef8",
+        "genre:c633eb52f63cec1d6b02d42448254cd801f5cbcaa254313c2795ce38bcd3a7fa",
+        "genre:7b7961caebbc881749ffcc9dc39fcc35bb3ebb05d3a264fac2b26814c45a47d5",
+        "genre:32e4bc02a7ccf34d72692db7f08aa945102e290beb4832d5673b987015d8cb4f",
+        "publisher:ff1a199925e407fa66d7b12bb36a68d12b990ad9b7f203f4690210027b938776",
+        "genre:0323eeb8b2e7c8900df1fadcf87b06f40d9c6d1f57aeb95d30f7d6e3abc7f2ec",
+        "publisher:a16c069f2b4e417cd64f2ca6d4c3dc781b728fdd6b888acfe5ed613d03e80a3a",
+        "publisher:f83f13f4763e73bb3163355b6d03b4448cb1b3bff0191d195e24cb7ef0db2c99",
+        "publisher:d75c9ab56e8544038e16ce9e45cc20ad5a0712264f32dd3acfea558fd853e58d",
+        "publisher:c2b42f6924217c17120d6695ef9a00c03489753bc153db8a068f0c1af5d8ffe9",
+        "publisher:44cddc3f1be25271c8c2a824d85521ee8087db49c90efed6c5b884c995f4dd90",
+        "publisher:8e05e6bc9ae9a7ff024a8e7aa02dbab0dac04c4536c4f7e213cf484a3d4b1221",
+        "publisher:c153445ac81ba6f8255fff1d45bf7f5978439ee0effc39c888bd7a4a7b238ebe",
+        "publisher:081beac300c38377b80ed2d9562509378c0ac7a7c2afc35c8ceaf7baafe5557f",
+        "genre:1cb542228c76558789d114d3cb273a75850cca54ec3ee9a41100f2dc56ee561e",
+        "publisher:6a5ebc8254dd22f2d54faeddfeee2143a3f7facb2de5aa61a00bb9146f2cca78",
+        "publisher:542f122aff6020d6299a3a83583d2a3913be30c08181dde137550063de971f79",
+        "publisher:ba995ef4f06ea5a7328c8b9e63f7b406fddd0f3b007896653b66c596c26fcf29",
+        "publisher:82d5546f034ec6510bdd86e323b883b772572d5009eaa41d462ba7d6480b04c0",
+        "publisher:c9bb858e7acbba9f67c9b54646e4c8cb5b7c23a92180e984c6c6a13473d29f5e",
+        "genre:c59885fd6110b3b1917925e7ee79a04b37e4cc146a1c38bd8f548161e6612b8e",
+        "publisher:2981572f90d357f42d17734a4748f1ef14e0ddca07a8620b4c2f9203216f24fc"
+      ]
+    }
+  },
+  "all_full_graph_counts_match_reports": true,
+  "output_files": [
+    {
+      "path": "behavioral_graph_full.json.gz",
+      "bytes": 2392255
+    },
+    {
+      "path": "behavioral_graph_visualization_subset.json",
+      "bytes": 800019
+    },
+    {
+      "path": "centrality_information.json.gz",
+      "bytes": 373540
+    },
+    {
+      "path": "community_information.json.gz",
+      "bytes": 175324
+    },
+    {
+      "path": "data_dictionary.json",
+      "bytes": 8207
+    },
+    {
+      "path": "metadata_graph_full.json.gz",
+      "bytes": 152313
+    },
+    {
+      "path": "metadata_graph_visualization_subset.json",
+      "bytes": 57342
+    },
+    {
+      "path": "prepare_visualization_data.py",
+      "bytes": 27005
+    },
+    {
+      "path": "README.md",
+      "bytes": 2490
+    },
+    {
+      "path": "reciprocal_behavioral_graph_full.json.gz",
+      "bytes": 3921243
+    },
+    {
+      "path": "reciprocal_behavioral_graph_visualization_subset.json",
+      "bytes": 694039
+    },
+    {
+      "path": "recommendation_examples.json",
+      "bytes": 5607
+    }
+  ],
+  "status": "PASS"
+}

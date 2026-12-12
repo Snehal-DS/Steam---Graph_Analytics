@@ -1,0 +1,123 @@
+{
+  "source_graph": "behavioral_graph_full.json.gz",
+  "source_examples": "recommendation_examples.json",
+  "entry_count": 29,
+  "games": [
+    {
+      "app_id": 10,
+      "name": "Counter-Strike"
+    },
+    {
+      "app_id": 20,
+      "name": "Team Fortress Classic"
+    },
+    {
+      "app_id": 40,
+      "name": "Deathmatch Classic"
+    },
+    {
+      "app_id": 50,
+      "name": "Half-Life: Opposing Force"
+    },
+    {
+      "app_id": 60,
+      "name": "Ricochet"
+    },
+    {
+      "app_id": 70,
+      "name": "Half-Life"
+    },
+    {
+      "app_id": 80,
+      "name": "Counter-Strike: Condition Zero"
+    },
+    {
+      "app_id": 100,
+      "name": "Counter-Strike: Condition Zero"
+    },
+    {
+      "app_id": 220,
+      "name": "Half-Life 2"
+    },
+    {
+      "app_id": 280,
+      "name": "Half-Life: Source"
+    },
+    {
+      "app_id": 300,
+      "name": "Day of Defeat: Source"
+    },
+    {
+      "app_id": 360,
+      "name": "Half-Life Deathmatch: Source"
+    },
+    {
+      "app_id": 380,
+      "name": "Half-Life 2: Episode One"
+    },
+    {
+      "app_id": 400,
+      "name": "Portal"
+    },
+    {
+      "app_id": 420,
+      "name": "Half-Life 2: Episode Two"
+    },
+    {
+      "app_id": 440,
+      "name": "Team Fortress 2"
+    },
+    {
+      "app_id": 500,
+      "name": "Left 4 Dead"
+    },
+    {
+      "app_id": 550,
+      "name": "Left 4 Dead 2"
+    },
+    {
+      "app_id": 570,
+      "name": "Dota 2"
+    },
+    {
+      "app_id": 620,
+      "name": "Portal 2"
+    },
+    {
+      "app_id": 730,
+      "name": "Counter-Strike: Global Offensive"
+    },
+    {
+      "app_id": 4000,
+      "name": "Garry's Mod"
+    },
+    {
+      "app_id": 8980,
+      "name": "Borderlands"
+    },
+    {
+      "app_id": 31220,
+      "name": "Sam & Max: The Devils Playhouse"
+    },
+    {
+      "app_id": 31230,
+      "name": "Sam & Max: The Devils Playhouse"
+    },
+    {
+      "app_id": 31240,
+      "name": "Sam & Max: The Devils Playhouse"
+    },
+    {
+      "app_id": 31250,
+      "name": "Sam & Max: The Devils Playhouse"
+    },
+    {
+      "app_id": 31260,
+      "name": "Sam & Max: The Devils Playhouse"
+    },
+    {
+      "app_id": 94520,
+      "name": "Back to the Future: The Game"
+    }
+  ]
+}

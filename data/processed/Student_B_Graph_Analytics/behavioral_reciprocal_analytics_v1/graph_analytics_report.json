@@ -1,0 +1,259 @@
+{
+  "status": "COMPLETED",
+  "spark_version": "4.2.0",
+  "master": "local[2]",
+  "driver_memory": "4g",
+  "shuffle_partitions": 16,
+  "graph_name": "behavioral_graph_reciprocal_v1",
+  "graph_input": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\student_b_graph_analytics\\behavioral_graph_reciprocal_v1",
+  "output_dir": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\student_b_graph_analytics\\behavioral_reciprocal_analytics_v1",
+  "vertex_count": 2527,
+  "edge_count": 199926,
+  "in_degree_summary": {
+    "count": 2527,
+    "min": 5.0,
+    "median": 70.0,
+    "mean": 79.115948,
+    "max": 301.0
+  },
+  "out_degree_summary": {
+    "count": 2527,
+    "min": 5.0,
+    "median": 70.0,
+    "mean": 79.115948,
+    "max": 301.0
+  },
+  "weighted_degree_summary": {
+    "weighted_out_degree": {
+      "count": 2527,
+      "min": 0.001429,
+      "median": 4.653737,
+      "mean": 5.911435,
+      "max": 27.249076
+    },
+    "weighted_in_degree": {
+      "count": 2527,
+      "min": 0.001429,
+      "median": 4.653737,
+      "mean": 5.911435,
+      "max": 27.249076
+    }
+  },
+  "lpa_summary": {
+    "max_iter": 5,
+    "num_communities": 17,
+    "community_size_stats": {
+      "count": 17,
+      "min": 1.0,
+      "median": 54.0,
+      "mean": 148.647059,
+      "max": 715.0
+    },
+    "top_10_communities": [
+      {
+        "label": 0,
+        "community_size": 715
+      },
+      {
+        "label": 4,
+        "community_size": 508
+      },
+      {
+        "label": 37,
+        "community_size": 408
+      },
+      {
+        "label": 3,
+        "community_size": 304
+      },
+      {
+        "label": 12,
+        "community_size": 232
+      },
+      {
+        "label": 20,
+        "community_size": 71
+      },
+      {
+        "label": 1,
+        "community_size": 65
+      },
+      {
+        "label": 90,
+        "community_size": 60
+      },
+      {
+        "label": 2,
+        "community_size": 54
+      },
+      {
+        "label": 17,
+        "community_size": 34
+      }
+    ]
+  },
+  "pagerank_summary": {
+    "reset_probability": 0.15,
+    "max_iter": 10,
+    "weighted": false,
+    "stats": {
+      "count": 2527,
+      "min": 0.2037,
+      "median": 0.905488,
+      "mean": 1.0,
+      "max": 3.264391
+    },
+    "top_10_vertices": [
+      {
+        "id": "game:46520",
+        "vertex_type": "game",
+        "vertex_name": "Wasteland Angel",
+        "app_id": 46520,
+        "pagerank": 3.2643911851207306
+      },
+      {
+        "id": "game:16710",
+        "vertex_type": "game",
+        "vertex_name": "Insecticide Part 1",
+        "app_id": 16710,
+        "pagerank": 3.2345455739836457
+      },
+      {
+        "id": "game:46850",
+        "vertex_type": "game",
+        "vertex_name": "Zombie Pirates",
+        "app_id": 46850,
+        "pagerank": 2.7362742059185114
+      },
+      {
+        "id": "game:11370",
+        "vertex_type": "game",
+        "vertex_name": "Nikopol: Secrets of the Immortals",
+        "app_id": 11370,
+        "pagerank": 2.6963244805942614
+      },
+      {
+        "id": "game:23460",
+        "vertex_type": "game",
+        "vertex_name": "Ceville",
+        "app_id": 23460,
+        "pagerank": 2.535449001027639
+      },
+      {
+        "id": "game:36270",
+        "vertex_type": "game",
+        "vertex_name": "Super Granny Collection",
+        "app_id": 36270,
+        "pagerank": 2.489288429148276
+      },
+      {
+        "id": "game:36280",
+        "vertex_type": "game",
+        "vertex_name": "Super Granny Collection",
+        "app_id": 36280,
+        "pagerank": 2.479317444937963
+      },
+      {
+        "id": "game:36290",
+        "vertex_type": "game",
+        "vertex_name": "Super Granny Collection",
+        "app_id": 36290,
+        "pagerank": 2.468909194001504
+      },
+      {
+        "id": "game:34630",
+        "vertex_type": "game",
+        "vertex_name": "Massive Assault",
+        "app_id": 34630,
+        "pagerank": 2.4406621344294823
+      },
+      {
+        "id": "game:34640",
+        "vertex_type": "game",
+        "vertex_name": "Massive Assault: Phantom Renaissance",
+        "app_id": 34640,
+        "pagerank": 2.4406621344294823
+      }
+    ]
+  },
+  "top_10_in_degree": [
+    {
+      "id": "game:46520",
+      "inDegree": 301,
+      "vertex_type": "game",
+      "vertex_name": "Wasteland Angel",
+      "app_id": 46520
+    },
+    {
+      "id": "game:16710",
+      "inDegree": 298,
+      "vertex_type": "game",
+      "vertex_name": "Insecticide Part 1",
+      "app_id": 16710
+    },
+    {
+      "id": "game:46850",
+      "inDegree": 247,
+      "vertex_type": "game",
+      "vertex_name": "Zombie Pirates",
+      "app_id": 46850
+    },
+    {
+      "id": "game:11370",
+      "inDegree": 245,
+      "vertex_type": "game",
+      "vertex_name": "Nikopol: Secrets of the Immortals",
+      "app_id": 11370
+    },
+    {
+      "id": "game:23460",
+      "inDegree": 227,
+      "vertex_type": "game",
+      "vertex_name": "Ceville",
+      "app_id": 23460
+    },
+    {
+      "id": "game:36270",
+      "inDegree": 225,
+      "vertex_type": "game",
+      "vertex_name": "Super Granny Collection",
+      "app_id": 36270
+    },
+    {
+      "id": "game:36280",
+      "inDegree": 224,
+      "vertex_type": "game",
+      "vertex_name": "Super Granny Collection",
+      "app_id": 36280
+    },
+    {
+      "id": "game:36290",
+      "inDegree": 223,
+      "vertex_type": "game",
+      "vertex_name": "Super Granny Collection",
+      "app_id": 36290
+    },
+    {
+      "id": "game:46400",
+      "inDegree": 221,
+      "vertex_type": "game",
+      "vertex_name": "Greed: Black Border",
+      "app_id": 46400
+    },
+    {
+      "id": "game:34630",
+      "inDegree": 220,
+      "vertex_type": "game",
+      "vertex_name": "Massive Assault",
+      "app_id": 34630
+    }
+  ],
+  "runtime_seconds": {
+    "in_degree_seconds": 1.7138,
+    "out_degree_seconds": 0.2377,
+    "weighted_out_degree_seconds": 0.5641,
+    "weighted_in_degree_seconds": 0.1778,
+    "label_propagation_seconds": 6.3531,
+    "pagerank_seconds": 3.9687
+  }
+}

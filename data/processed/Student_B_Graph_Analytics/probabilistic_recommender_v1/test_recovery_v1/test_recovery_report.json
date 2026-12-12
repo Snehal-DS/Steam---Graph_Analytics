@@ -1,0 +1,64 @@
+{
+  "status": "COMPLETED",
+  "run_mode": "test_only_recovery",
+  "config_path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\Student_B_Graph_Analytics\\config\\probabilistic_recommender_v1.json",
+  "source_hash": "f87d2766d83833a4a7d1940ea9b1d1ef571200282a792d6c25116f09057c1c07",
+  "experiment_dir": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\Student_B_Graph_Analytics\\probabilistic_recommender_v1",
+  "output_dir": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\Student_B_Graph_Analytics\\probabilistic_recommender_v1\\test_recovery_v1",
+  "selected_alpha": 0.6,
+  "selected_coefficients": {
+    "alpha": 0.6,
+    "beta_0": -2.677377381006059,
+    "beta_B": 1.576686885688293,
+    "loss": 0.36637087590155415,
+    "iterations": 4.0,
+    "projected_gradient_norm": 3.3511213780536434e-09,
+    "converged": true
+  },
+  "training_rerun": false,
+  "validation_rerun": false,
+  "test_pair_exclusion": {
+    "user_id": "76561197973222695",
+    "app_id": 220
+  },
+  "test_labels_used_for_model_selection_or_fitting": false,
+  "runtime_temp_path": "C:\\NAACOD~1\\CODESK~1\\ADVBIG~1\\STEAM-~1\\data\\PROCES~1\\STUDEN~1\\PR2AFF~1\\TEST_R~1\\LAUNCH~1",
+  "schemas": {
+    "l1": "struct<user_id:string,app_id:int,play_time:bigint>",
+    "baseline_edges": "struct<source_app_id:int,candidate_app_id:int,shared_users:bigint,co_purchase_score:double,neighbor_rank:int>",
+    "context_edges": "struct<src_app_id:int,dst_app_id:int,weight:double,source_rank:int,metadata_jaccard:double,has_source_metadata:boolean,has_destination_metadata:boolean>"
+  },
+  "spark_version": "4.2.0",
+  "test_users": 50000,
+  "test_pairs_before_exclusion": 116314,
+  "test_relevance_pairs_after_exclusion": 116313,
+  "documented_overlap_pairs_excluded": 1,
+  "remaining_l1_test_overlaps": 0,
+  "candidate_pairs_after_seen_filter": 9836175,
+  "positive_candidate_coverage": 0.9275919286752126,
+  "positive_targets_in_candidates": 107891,
+  "test_metrics": {
+    "10": {
+      "precision": 0.09314400000000611,
+      "recall": 0.5922051459992351,
+      "ndcg": 0.47099277153989233,
+      "evaluated_users": 50000
+    },
+    "20": {
+      "precision": 0.057533000000004185,
+      "recall": 0.6740432403234743,
+      "ndcg": 0.49427461515561283,
+      "evaluated_users": 50000
+    }
+  },
+  "probability_diagnostics": {
+    "rows": 9836175,
+    "min_probability": 0.06432370963277112,
+    "max_probability": 0.9996861898138439,
+    "near_zero_probability_rows": 0,
+    "near_one_probability_rows": 0,
+    "all_probabilities_valid": true
+  },
+  "runtime_seconds": 282.912,
+  "candidate_construction": "L1 history for the same official test users -> shared-audience directed edges with B and C sums -> left-anti seen-game filter"
+}

@@ -1,0 +1,17 @@
+{
+  "status": "BUILT",
+  "source": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\shared_audience_baseline_v1\\top_shared_audience_game_pairs_parquet",
+  "output": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\student_b_graph_analytics\\behavioral_graph_v1",
+  "add_reverse_edges": false,
+  "vertex_count": 2527,
+  "edge_summary": {
+    "edge_rows": 125062,
+    "distinct_directed_pairs": 125062,
+    "min_weight": 2.2899015342340278e-05,
+    "max_weight": 0.5,
+    "mean_weight": 0.08796826238411508
+  },
+  "missing_reverse_pairs_before_reversal": 74864,
+  "reverse_edges_added": false,
+  "synthesized_reverse_edge_count": 0
+}

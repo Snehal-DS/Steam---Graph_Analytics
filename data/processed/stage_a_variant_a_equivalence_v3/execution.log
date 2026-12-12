@@ -1,0 +1,6 @@
+2026-12-06 18:53:20,071 | ERROR | Exact-equivalence gate stopped: 'saved_recommendations'
+Traceback (most recent call last):
+  File "C:\Naa Code\Code SK SEM 5\Adv Big Data Tools\Steam - Graph_Analytics\src\run_stage_a_variant_a_equivalence_v3.py", line 217, in main
+    saved_recs = spark.read.parquet(str(paths["saved_recommendations"]))
+                                        ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyError: 'saved_recommendations'

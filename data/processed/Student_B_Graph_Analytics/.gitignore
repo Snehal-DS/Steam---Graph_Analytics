@@ -1,0 +1,4 @@
+__pycache__/
+*.py[cod]
+config/project_config.json
+.pytest_cache/

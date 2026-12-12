@@ -1,0 +1,679 @@
+{
+  "status": "FAILED",
+  "created_utc": "2026-12-06T09:56:46.888645+00:00",
+  "output_dir": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\stage_a_variant_a_equivalence_v4",
+  "config_path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\config\\stage_a_variant_a_equivalence_v4.json",
+  "provenance_limitation": "The saved recommendation artifact has no verified execution manifest. This run reconstructs Variant A using approved top-level inputs; it does not prove historical artifact provenance.",
+  "saved_recommendations_preflight": {
+    "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\shared_audience_baseline_v1\\user_recommendations_parquet",
+    "exists": true,
+    "readable": true,
+    "schema": "user_id: string\nrank: int32 not null\napp_id: int32\nrecommendation_score: double\n-- schema metadata --\norg.apache.spark.version: '4.3.0'\norg.apache.spark.sql.parquet.row.metadata: '{\"type\":\"struct\",\"fields\":[{\"' + 271",
+    "required_fields": [
+      "user_id",
+      "rank",
+      "app_id"
+    ],
+    "missing_fields": [],
+    "rows": 1000000,
+    "distinct_users": 50000,
+    "rank_counts": {
+      "1": 50000,
+      "2": 50000,
+      "3": 50000,
+      "4": 50000,
+      "5": 50000,
+      "6": 50000,
+      "7": 50000,
+      "8": 50000,
+      "9": 50000,
+      "10": 50000,
+      "11": 50000,
+      "12": 50000,
+      "13": 50000,
+      "14": 50000,
+      "15": 50000,
+      "16": 50000,
+      "17": 50000,
+      "18": 50000,
+      "19": 50000,
+      "20": 50000
+    },
+    "null_counts": {
+      "user_id": 0,
+      "rank": 0,
+      "app_id": 0
+    },
+    "passed": true
+  },
+  "runtime": {
+    "python": "3.13.7",
+    "java_home": "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot",
+    "spark_home": "C:\\NAACOD~1\\CODESK~1\\ADVBIG~1\\STEAM-~1\\VENV_G~1\\Lib\\SITE-P~1\\pyspark",
+    "spark_temp": "C:\\NAACOD~1\\CODESK~1\\ADVBIG~1\\STEAM-~1\\data\\PROCES~1\\STAGE_~4\\LAUNCH~1",
+    "os": "Windows-11-10.0.26300-SP0",
+    "version_expected": "4.2.0",
+    "master": "local[2]",
+    "driver_memory": "4g",
+    "shuffle_partitions": 8,
+    "adaptive_enabled": true,
+    "ranking": "score descending, AppID ascending",
+    "spark_version": "4.2.0"
+  },
+  "source_hashes": {
+    "runner": "370f578a3ae90e220a387c358b358ffcad4ef7bdf1e3541721e0ae8ff0b7acbb",
+    "config": "e6049162f80ea20126ea784f05d80cd62fe539bfcf4eda901ff4fe5ce2ad5ef8",
+    "diagnostic_report": "c866aa0ba477068586b8294f66c38e12a2c53cd169456d1a9474a281abbe9975"
+  },
+  "input_file_manifest": {
+    "l1": [
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\._SUCCESS.crc",
+        "bytes": 8,
+        "modified": "2026-12-05T14:31:06"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\.part-00000-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c000.snappy.parquet.crc",
+        "bytes": 134012,
+        "modified": "2026-12-05T14:30:32"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\.part-00000-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c001.snappy.parquet.crc",
+        "bytes": 153540,
+        "modified": "2026-12-05T14:30:34"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\.part-00000-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c002.snappy.parquet.crc",
+        "bytes": 59632,
+        "modified": "2026-12-05T14:30:36"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\.part-00001-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c000.snappy.parquet.crc",
+        "bytes": 134064,
+        "modified": "2026-12-05T14:30:32"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\.part-00001-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c001.snappy.parquet.crc",
+        "bytes": 153612,
+        "modified": "2026-12-05T14:30:34"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\.part-00001-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c002.snappy.parquet.crc",
+        "bytes": 58428,
+        "modified": "2026-12-05T14:30:36"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\.part-00002-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c000.snappy.parquet.crc",
+        "bytes": 134392,
+        "modified": "2026-12-05T14:30:42"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\.part-00002-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c001.snappy.parquet.crc",
+        "bytes": 153556,
+        "modified": "2026-12-05T14:30:46"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\.part-00002-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c002.snappy.parquet.crc",
+        "bytes": 57784,
+        "modified": "2026-12-05T14:30:46"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\.part-00003-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c000.snappy.parquet.crc",
+        "bytes": 133852,
+        "modified": "2026-12-05T14:30:42"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\.part-00003-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c001.snappy.parquet.crc",
+        "bytes": 153784,
+        "modified": "2026-12-05T14:30:46"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\.part-00003-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c002.snappy.parquet.crc",
+        "bytes": 58064,
+        "modified": "2026-12-05T14:30:46"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\.part-00004-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c000.snappy.parquet.crc",
+        "bytes": 134012,
+        "modified": "2026-12-05T14:30:52"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\.part-00004-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c001.snappy.parquet.crc",
+        "bytes": 152996,
+        "modified": "2026-12-05T14:30:56"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\.part-00004-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c002.snappy.parquet.crc",
+        "bytes": 58788,
+        "modified": "2026-12-05T14:30:56"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\.part-00005-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c000.snappy.parquet.crc",
+        "bytes": 134088,
+        "modified": "2026-12-05T14:30:52"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\.part-00005-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c001.snappy.parquet.crc",
+        "bytes": 153408,
+        "modified": "2026-12-05T14:30:56"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\.part-00005-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c002.snappy.parquet.crc",
+        "bytes": 58896,
+        "modified": "2026-12-05T14:30:56"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\.part-00006-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c000.snappy.parquet.crc",
+        "bytes": 134236,
+        "modified": "2026-12-05T14:31:02"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\.part-00006-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c001.snappy.parquet.crc",
+        "bytes": 153444,
+        "modified": "2026-12-05T14:31:04"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\.part-00006-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c002.snappy.parquet.crc",
+        "bytes": 58372,
+        "modified": "2026-12-05T14:31:06"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\.part-00007-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c000.snappy.parquet.crc",
+        "bytes": 133808,
+        "modified": "2026-12-05T14:31:02"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\.part-00007-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c001.snappy.parquet.crc",
+        "bytes": 153632,
+        "modified": "2026-12-05T14:31:04"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\.part-00007-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c002.snappy.parquet.crc",
+        "bytes": 59192,
+        "modified": "2026-12-05T14:31:06"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\_SUCCESS",
+        "bytes": 0,
+        "modified": "2026-12-05T14:31:06"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\part-00000-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c000.snappy.parquet",
+        "bytes": 17152274,
+        "modified": "2026-12-05T14:30:32"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\part-00000-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c001.snappy.parquet",
+        "bytes": 19652051,
+        "modified": "2026-12-05T14:30:34"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\part-00000-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c002.snappy.parquet",
+        "bytes": 7631695,
+        "modified": "2026-12-05T14:30:36"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\part-00001-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c000.snappy.parquet",
+        "bytes": 17159156,
+        "modified": "2026-12-05T14:30:32"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\part-00001-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c001.snappy.parquet",
+        "bytes": 19661053,
+        "modified": "2026-12-05T14:30:34"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\part-00001-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c002.snappy.parquet",
+        "bytes": 7477382,
+        "modified": "2026-12-05T14:30:36"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\part-00002-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c000.snappy.parquet",
+        "bytes": 17201134,
+        "modified": "2026-12-05T14:30:42"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\part-00002-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c001.snappy.parquet",
+        "bytes": 19653802,
+        "modified": "2026-12-05T14:30:46"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\part-00002-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c002.snappy.parquet",
+        "bytes": 7394869,
+        "modified": "2026-12-05T14:30:46"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\part-00003-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c000.snappy.parquet",
+        "bytes": 17131643,
+        "modified": "2026-12-05T14:30:42"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\part-00003-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c001.snappy.parquet",
+        "bytes": 19683324,
+        "modified": "2026-12-05T14:30:46"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\part-00003-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c002.snappy.parquet",
+        "bytes": 7430676,
+        "modified": "2026-12-05T14:30:46"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\part-00004-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c000.snappy.parquet",
+        "bytes": 17152051,
+        "modified": "2026-12-05T14:30:52"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\part-00004-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c001.snappy.parquet",
+        "bytes": 19582064,
+        "modified": "2026-12-05T14:30:56"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\part-00004-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c002.snappy.parquet",
+        "bytes": 7523665,
+        "modified": "2026-12-05T14:30:56"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\part-00005-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c000.snappy.parquet",
+        "bytes": 17161978,
+        "modified": "2026-12-05T14:30:52"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\part-00005-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c001.snappy.parquet",
+        "bytes": 19635006,
+        "modified": "2026-12-05T14:30:56"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\part-00005-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c002.snappy.parquet",
+        "bytes": 7537659,
+        "modified": "2026-12-05T14:30:56"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\part-00006-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c000.snappy.parquet",
+        "bytes": 17181177,
+        "modified": "2026-12-05T14:31:02"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\part-00006-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c001.snappy.parquet",
+        "bytes": 19639794,
+        "modified": "2026-12-05T14:31:04"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\part-00006-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c002.snappy.parquet",
+        "bytes": 7470254,
+        "modified": "2026-12-05T14:31:06"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\part-00007-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c000.snappy.parquet",
+        "bytes": 17126131,
+        "modified": "2026-12-05T14:31:02"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\part-00007-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c001.snappy.parquet",
+        "bytes": 19663669,
+        "modified": "2026-12-05T14:31:04"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet\\part-00007-c1d446c4-221e-4add-b6cf-e6dc0d17b9c7-c002.snappy.parquet",
+        "bytes": 7575274,
+        "modified": "2026-12-05T14:31:06"
+      }
+    ],
+    "test_game": [
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\external\\scgrec\\steam_data\\test_data\\test_game.txt",
+        "bytes": 1524869,
+        "modified": "2026-12-06T15:47:35.362437"
+      }
+    ],
+    "saved_edges": [
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\shared_audience_baseline_v1\\top_shared_audience_game_pairs_parquet\\._SUCCESS.crc",
+        "bytes": 8,
+        "modified": "2026-12-05T15:48:30"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\shared_audience_baseline_v1\\top_shared_audience_game_pairs_parquet\\.part-00000-b2115bbf-7fd2-4be8-abdd-44754bd23662-c000.snappy.parquet.crc",
+        "bytes": 1244,
+        "modified": "2026-12-05T15:48:30"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\shared_audience_baseline_v1\\top_shared_audience_game_pairs_parquet\\.part-00001-b2115bbf-7fd2-4be8-abdd-44754bd23662-c000.snappy.parquet.crc",
+        "bytes": 1324,
+        "modified": "2026-12-05T15:48:30"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\shared_audience_baseline_v1\\top_shared_audience_game_pairs_parquet\\.part-00002-b2115bbf-7fd2-4be8-abdd-44754bd23662-c000.snappy.parquet.crc",
+        "bytes": 1392,
+        "modified": "2026-12-05T15:48:30"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\shared_audience_baseline_v1\\top_shared_audience_game_pairs_parquet\\.part-00003-b2115bbf-7fd2-4be8-abdd-44754bd23662-c000.snappy.parquet.crc",
+        "bytes": 1436,
+        "modified": "2026-12-05T15:48:30"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\shared_audience_baseline_v1\\top_shared_audience_game_pairs_parquet\\.part-00004-b2115bbf-7fd2-4be8-abdd-44754bd23662-c000.snappy.parquet.crc",
+        "bytes": 1212,
+        "modified": "2026-12-05T15:48:30"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\shared_audience_baseline_v1\\top_shared_audience_game_pairs_parquet\\.part-00005-b2115bbf-7fd2-4be8-abdd-44754bd23662-c000.snappy.parquet.crc",
+        "bytes": 1300,
+        "modified": "2026-12-05T15:48:30"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\shared_audience_baseline_v1\\top_shared_audience_game_pairs_parquet\\.part-00006-b2115bbf-7fd2-4be8-abdd-44754bd23662-c000.snappy.parquet.crc",
+        "bytes": 1280,
+        "modified": "2026-12-05T15:48:30"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\shared_audience_baseline_v1\\top_shared_audience_game_pairs_parquet\\.part-00007-b2115bbf-7fd2-4be8-abdd-44754bd23662-c000.snappy.parquet.crc",
+        "bytes": 1328,
+        "modified": "2026-12-05T15:48:30"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\shared_audience_baseline_v1\\top_shared_audience_game_pairs_parquet\\_SUCCESS",
+        "bytes": 0,
+        "modified": "2026-12-05T15:48:30"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\shared_audience_baseline_v1\\top_shared_audience_game_pairs_parquet\\part-00000-b2115bbf-7fd2-4be8-abdd-44754bd23662-c000.snappy.parquet",
+        "bytes": 158065,
+        "modified": "2026-12-05T15:48:30"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\shared_audience_baseline_v1\\top_shared_audience_game_pairs_parquet\\part-00001-b2115bbf-7fd2-4be8-abdd-44754bd23662-c000.snappy.parquet",
+        "bytes": 168116,
+        "modified": "2026-12-05T15:48:30"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\shared_audience_baseline_v1\\top_shared_audience_game_pairs_parquet\\part-00002-b2115bbf-7fd2-4be8-abdd-44754bd23662-c000.snappy.parquet",
+        "bytes": 176899,
+        "modified": "2026-12-05T15:48:30"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\shared_audience_baseline_v1\\top_shared_audience_game_pairs_parquet\\part-00003-b2115bbf-7fd2-4be8-abdd-44754bd23662-c000.snappy.parquet",
+        "bytes": 182515,
+        "modified": "2026-12-05T15:48:30"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\shared_audience_baseline_v1\\top_shared_audience_game_pairs_parquet\\part-00004-b2115bbf-7fd2-4be8-abdd-44754bd23662-c000.snappy.parquet",
+        "bytes": 153702,
+        "modified": "2026-12-05T15:48:30"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\shared_audience_baseline_v1\\top_shared_audience_game_pairs_parquet\\part-00005-b2115bbf-7fd2-4be8-abdd-44754bd23662-c000.snappy.parquet",
+        "bytes": 165176,
+        "modified": "2026-12-05T15:48:30"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\shared_audience_baseline_v1\\top_shared_audience_game_pairs_parquet\\part-00006-b2115bbf-7fd2-4be8-abdd-44754bd23662-c000.snappy.parquet",
+        "bytes": 162332,
+        "modified": "2026-12-05T15:48:30"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\shared_audience_baseline_v1\\top_shared_audience_game_pairs_parquet\\part-00007-b2115bbf-7fd2-4be8-abdd-44754bd23662-c000.snappy.parquet",
+        "bytes": 168838,
+        "modified": "2026-12-05T15:48:30"
+      }
+    ],
+    "graph_edges": [
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\Student_B_Graph_Analytics\\behavioral_graph_v1\\edges_parquet\\._SUCCESS.crc",
+        "bytes": 8,
+        "modified": "2026-12-06T16:04:03.711979"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\Student_B_Graph_Analytics\\behavioral_graph_v1\\edges_parquet\\.part-00000-e075a3f6-bab5-44ed-8124-d2f53826bda6-c000.snappy.parquet.crc",
+        "bytes": 4740,
+        "modified": "2026-12-06T16:04:03.696951"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\Student_B_Graph_Analytics\\behavioral_graph_v1\\edges_parquet\\.part-00001-e075a3f6-bab5-44ed-8124-d2f53826bda6-c000.snappy.parquet.crc",
+        "bytes": 4348,
+        "modified": "2026-12-06T16:04:03.696951"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\Student_B_Graph_Analytics\\behavioral_graph_v1\\edges_parquet\\_SUCCESS",
+        "bytes": 0,
+        "modified": "2026-12-06T16:04:03.711979"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\Student_B_Graph_Analytics\\behavioral_graph_v1\\edges_parquet\\part-00000-e075a3f6-bab5-44ed-8124-d2f53826bda6-c000.snappy.parquet",
+        "bytes": 605476,
+        "modified": "2026-12-06T16:04:03.696951"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\Student_B_Graph_Analytics\\behavioral_graph_v1\\edges_parquet\\part-00001-e075a3f6-bab5-44ed-8124-d2f53826bda6-c000.snappy.parquet",
+        "bytes": 555076,
+        "modified": "2026-12-06T16:04:03.696951"
+      }
+    ],
+    "diagnostic_a_top20": [
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\baseline_reconstruction_diagnostic_v4\\results\\A_original_8\\top20_ranked_parquet\\._SUCCESS.crc",
+        "bytes": 8,
+        "modified": "2026-12-06T18:12:33.472309"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\baseline_reconstruction_diagnostic_v4\\results\\A_original_8\\top20_ranked_parquet\\.part-00000-42fffa0d-9dbc-433d-b44e-75bf998cd84a-c000.snappy.parquet.crc",
+        "bytes": 9520,
+        "modified": "2026-12-06T18:12:33.263332"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\baseline_reconstruction_diagnostic_v4\\results\\A_original_8\\top20_ranked_parquet\\.part-00001-42fffa0d-9dbc-433d-b44e-75bf998cd84a-c000.snappy.parquet.crc",
+        "bytes": 9608,
+        "modified": "2026-12-06T18:12:33.264328"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\baseline_reconstruction_diagnostic_v4\\results\\A_original_8\\top20_ranked_parquet\\.part-00002-42fffa0d-9dbc-433d-b44e-75bf998cd84a-c000.snappy.parquet.crc",
+        "bytes": 9488,
+        "modified": "2026-12-06T18:12:33.328357"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\baseline_reconstruction_diagnostic_v4\\results\\A_original_8\\top20_ranked_parquet\\.part-00003-42fffa0d-9dbc-433d-b44e-75bf998cd84a-c000.snappy.parquet.crc",
+        "bytes": 9508,
+        "modified": "2026-12-06T18:12:33.329352"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\baseline_reconstruction_diagnostic_v4\\results\\A_original_8\\top20_ranked_parquet\\.part-00004-42fffa0d-9dbc-433d-b44e-75bf998cd84a-c000.snappy.parquet.crc",
+        "bytes": 9448,
+        "modified": "2026-12-06T18:12:33.385719"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\baseline_reconstruction_diagnostic_v4\\results\\A_original_8\\top20_ranked_parquet\\.part-00005-42fffa0d-9dbc-433d-b44e-75bf998cd84a-c000.snappy.parquet.crc",
+        "bytes": 9512,
+        "modified": "2026-12-06T18:12:33.386693"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\baseline_reconstruction_diagnostic_v4\\results\\A_original_8\\top20_ranked_parquet\\.part-00006-42fffa0d-9dbc-433d-b44e-75bf998cd84a-c000.snappy.parquet.crc",
+        "bytes": 9564,
+        "modified": "2026-12-06T18:12:33.448773"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\baseline_reconstruction_diagnostic_v4\\results\\A_original_8\\top20_ranked_parquet\\.part-00007-42fffa0d-9dbc-433d-b44e-75bf998cd84a-c000.snappy.parquet.crc",
+        "bytes": 9436,
+        "modified": "2026-12-06T18:12:33.447773"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\baseline_reconstruction_diagnostic_v4\\results\\A_original_8\\top20_ranked_parquet\\_SUCCESS",
+        "bytes": 0,
+        "modified": "2026-12-06T18:12:33.472309"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\baseline_reconstruction_diagnostic_v4\\results\\A_original_8\\top20_ranked_parquet\\part-00000-42fffa0d-9dbc-433d-b44e-75bf998cd84a-c000.snappy.parquet",
+        "bytes": 1217519,
+        "modified": "2026-12-06T18:12:33.263332"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\baseline_reconstruction_diagnostic_v4\\results\\A_original_8\\top20_ranked_parquet\\part-00001-42fffa0d-9dbc-433d-b44e-75bf998cd84a-c000.snappy.parquet",
+        "bytes": 1228618,
+        "modified": "2026-12-06T18:12:33.264328"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\baseline_reconstruction_diagnostic_v4\\results\\A_original_8\\top20_ranked_parquet\\part-00002-42fffa0d-9dbc-433d-b44e-75bf998cd84a-c000.snappy.parquet",
+        "bytes": 1213208,
+        "modified": "2026-12-06T18:12:33.328357"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\baseline_reconstruction_diagnostic_v4\\results\\A_original_8\\top20_ranked_parquet\\part-00003-42fffa0d-9dbc-433d-b44e-75bf998cd84a-c000.snappy.parquet",
+        "bytes": 1215763,
+        "modified": "2026-12-06T18:12:33.329352"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\baseline_reconstruction_diagnostic_v4\\results\\A_original_8\\top20_ranked_parquet\\part-00004-42fffa0d-9dbc-433d-b44e-75bf998cd84a-c000.snappy.parquet",
+        "bytes": 1208078,
+        "modified": "2026-12-06T18:12:33.385719"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\baseline_reconstruction_diagnostic_v4\\results\\A_original_8\\top20_ranked_parquet\\part-00005-42fffa0d-9dbc-433d-b44e-75bf998cd84a-c000.snappy.parquet",
+        "bytes": 1216077,
+        "modified": "2026-12-06T18:12:33.386693"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\baseline_reconstruction_diagnostic_v4\\results\\A_original_8\\top20_ranked_parquet\\part-00006-42fffa0d-9dbc-433d-b44e-75bf998cd84a-c000.snappy.parquet",
+        "bytes": 1222978,
+        "modified": "2026-12-06T18:12:33.448773"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\baseline_reconstruction_diagnostic_v4\\results\\A_original_8\\top20_ranked_parquet\\part-00007-42fffa0d-9dbc-433d-b44e-75bf998cd84a-c000.snappy.parquet",
+        "bytes": 1206491,
+        "modified": "2026-12-06T18:12:33.447773"
+      }
+    ],
+    "diagnostic_a_candidate_keys": [
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\baseline_reconstruction_diagnostic_v4\\results\\A_original_8\\candidate_pairs_after_seen_parquet\\._SUCCESS.crc",
+        "bytes": 8,
+        "modified": "2026-12-06T18:12:28.724179"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\baseline_reconstruction_diagnostic_v4\\results\\A_original_8\\candidate_pairs_after_seen_parquet\\.part-00000-1a7d3818-28ea-4912-9fab-a48b5b787398-c000.snappy.parquet.crc",
+        "bytes": 161744,
+        "modified": "2026-12-06T18:12:28.707174"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\baseline_reconstruction_diagnostic_v4\\results\\A_original_8\\candidate_pairs_after_seen_parquet\\.part-00001-1a7d3818-28ea-4912-9fab-a48b5b787398-c000.snappy.parquet.crc",
+        "bytes": 161864,
+        "modified": "2026-12-06T18:12:28.709175"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\baseline_reconstruction_diagnostic_v4\\results\\A_original_8\\candidate_pairs_after_seen_parquet\\_SUCCESS",
+        "bytes": 0,
+        "modified": "2026-12-06T18:12:28.724179"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\baseline_reconstruction_diagnostic_v4\\results\\A_original_8\\candidate_pairs_after_seen_parquet\\part-00000-1a7d3818-28ea-4912-9fab-a48b5b787398-c000.snappy.parquet",
+        "bytes": 20701888,
+        "modified": "2026-12-06T18:12:28.707174"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\baseline_reconstruction_diagnostic_v4\\results\\A_original_8\\candidate_pairs_after_seen_parquet\\part-00001-1a7d3818-28ea-4912-9fab-a48b5b787398-c000.snappy.parquet",
+        "bytes": 20717492,
+        "modified": "2026-12-06T18:12:28.710175"
+      }
+    ],
+    "diagnostic_a_scored_candidates_for_mismatch_users": [
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\baseline_reconstruction_diagnostic_v4\\results\\A_original_8\\all_candidate_scores_for_mismatched_users_parquet\\._SUCCESS.crc",
+        "bytes": 8,
+        "modified": "2026-12-06T18:19:47.964940"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\baseline_reconstruction_diagnostic_v4\\results\\A_original_8\\all_candidate_scores_for_mismatched_users_parquet\\.part-00000-edb3118e-0f76-44fd-b977-b0e1a5913e9c-c000.snappy.parquet.crc",
+        "bytes": 32,
+        "modified": "2026-12-06T18:19:47.456652"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\baseline_reconstruction_diagnostic_v4\\results\\A_original_8\\all_candidate_scores_for_mismatched_users_parquet\\.part-00001-edb3118e-0f76-44fd-b977-b0e1a5913e9c-c000.snappy.parquet.crc",
+        "bytes": 96,
+        "modified": "2026-12-06T18:19:47.458602"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\baseline_reconstruction_diagnostic_v4\\results\\A_original_8\\all_candidate_scores_for_mismatched_users_parquet\\_SUCCESS",
+        "bytes": 0,
+        "modified": "2026-12-06T18:19:47.963930"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\baseline_reconstruction_diagnostic_v4\\results\\A_original_8\\all_candidate_scores_for_mismatched_users_parquet\\part-00000-edb3118e-0f76-44fd-b977-b0e1a5913e9c-c000.snappy.parquet",
+        "bytes": 2870,
+        "modified": "2026-12-06T18:19:47.456652"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\baseline_reconstruction_diagnostic_v4\\results\\A_original_8\\all_candidate_scores_for_mismatched_users_parquet\\part-00001-edb3118e-0f76-44fd-b977-b0e1a5913e9c-c000.snappy.parquet",
+        "bytes": 10973,
+        "modified": "2026-12-06T18:19:47.458602"
+      }
+    ],
+    "diagnostic_report": [
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\baseline_reconstruction_diagnostic_v4\\results\\diagnostic_report.json",
+        "bytes": 46932,
+        "modified": "2026-12-06T18:20:36.212137"
+      }
+    ],
+    "saved_recommendations": [
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\shared_audience_baseline_v1\\user_recommendations_parquet\\._SUCCESS.crc",
+        "bytes": 8,
+        "modified": "2026-12-05T15:49:24"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\shared_audience_baseline_v1\\user_recommendations_parquet\\.part-00000-21f01840-b1cf-453f-8b28-24bb567b9a1d-c000.snappy.parquet.crc",
+        "bytes": 37272,
+        "modified": "2026-12-05T15:49:24"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\shared_audience_baseline_v1\\user_recommendations_parquet\\.part-00001-21f01840-b1cf-453f-8b28-24bb567b9a1d-c000.snappy.parquet.crc",
+        "bytes": 37144,
+        "modified": "2026-12-05T15:49:24"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\shared_audience_baseline_v1\\user_recommendations_parquet\\_SUCCESS",
+        "bytes": 0,
+        "modified": "2026-12-05T15:49:24"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\shared_audience_baseline_v1\\user_recommendations_parquet\\part-00000-21f01840-b1cf-453f-8b28-24bb567b9a1d-c000.snappy.parquet",
+        "bytes": 4769402,
+        "modified": "2026-12-05T15:49:24"
+      },
+      {
+        "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\shared_audience_baseline_v1\\user_recommendations_parquet\\part-00001-21f01840-b1cf-453f-8b28-24bb567b9a1d-c000.snappy.parquet",
+        "bytes": 4753221,
+        "modified": "2026-12-05T15:49:24"
+      }
+    ]
+  },
+  "inputs": {
+    "l1": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet",
+    "test_game": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\external\\scgrec\\steam_data\\test_data\\test_game.txt",
+    "saved_edges": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\shared_audience_baseline_v1\\top_shared_audience_game_pairs_parquet",
+    "graph_edges": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\Student_B_Graph_Analytics\\behavioral_graph_v1\\edges_parquet",
+    "diagnostic_a_top20": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\baseline_reconstruction_diagnostic_v4\\results\\A_original_8\\top20_ranked_parquet",
+    "diagnostic_a_candidate_keys": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\baseline_reconstruction_diagnostic_v4\\results\\A_original_8\\candidate_pairs_after_seen_parquet",
+    "diagnostic_a_scored_candidates_for_mismatch_users": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\baseline_reconstruction_diagnostic_v4\\results\\A_original_8\\all_candidate_scores_for_mismatched_users_parquet",
+    "diagnostic_report": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\baseline_reconstruction_diagnostic_v4\\results\\diagnostic_report.json",
+    "output_root": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed",
+    "saved_recommendations": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\shared_audience_baseline_v1\\user_recommendations_parquet"
+  },
+  "stages_not_run": [
+    "metadata feature construction",
+    "Jaccard similarity",
+    "alpha tuning",
+    "recommendation metrics",
+    "test-set evaluation"
+  ],
+  "schemas": {
+    "l1": "struct<user_id:string,app_id:int,play_time:bigint>",
+    "saved_edges": "struct<source_app_id:int,candidate_app_id:int,shared_users:bigint,co_purchase_score:double,neighbor_rank:int>",
+    "graph_edges": "struct<src:string,dst:string,weight:double,src_app_id:bigint,dst_app_id:bigint,is_reverse_synthesized:boolean,source_rank:int>",
+    "diagnostic_a_top20": "struct<user_id:string,rank:int,candidate_app_id:bigint,recommendation_score:double>",
+    "diagnostic_a_candidate_keys": "struct<user_id:string,candidate_app_id:bigint>",
+    "diagnostic_a_saved_candidate_scores": "struct<user_id:string,candidate_app_id:bigint,recommendation_score:double>",
+    "saved_recommendations": "struct<user_id:string,rank:int,app_id:int,recommendation_score:double>"
+  },
+  "failure": "AnalysisException: [UNRESOLVED_COLUMN.WITH_SUGGESTION] A column, variable, or function parameter with name `b`.`shared_users` cannot be resolved. Did you mean one of the following? [`a`.`shared_users`, `a`.`dst`, `a`.`src`, `a`.`rank`, `b`.`rank`]. SQLSTATE: 42703;\n'Filter '`!`('`=`(shared_users#31L, 'b.shared_users))\n+- Project [src#29L, dst#30L, shared_users#31L, weight#32, rank#33, weight#37, rank#38]\n   +- Join Inner, ((src#29L = src#35L) AND (dst#30L = dst#36L))\n      :- SubqueryAlias a\n      :  +- Project [cast(source_app_id#4 as bigint) AS src#29L, cast(candidate_app_id#5 as bigint) AS dst#30L, cast(shared_users#6L as bigint) AS shared_users#31L, cast(co_purchase_score#7 as double) AS weight#32, cast(neighbor_rank#8 as int) AS rank#33]\n      :     +- Relation [source_app_id#4,candidate_app_id#5,shared_users#6L,co_purchase_score#7,neighbor_rank#8] parquet\n      +- SubqueryAlias b\n         +- Project [cast(src_app_id#12L as bigint) AS src#35L, cast(dst_app_id#13L as bigint) AS dst#36L, cast(weight#11 as double) AS weight#37, cast(source_rank#15 as int) AS rank#38]\n            +- Relation [src#9,dst#10,weight#11,src_app_id#12L,dst_app_id#13L,is_reverse_synthesized#14,source_rank#15] parquet\n",
+  "elapsed_seconds": 5.63,
+  "failed_utc": "2026-12-06T09:56:56.591277+00:00"
+}

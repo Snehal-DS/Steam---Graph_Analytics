@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#E9ECEB">
+  <link rel="icon" href="data:,">
+  <title>Steam Graph Analytics · Student B</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#explorer" aria-label="Steam Graph Analytics home">
+      <span class="brand-mark" aria-hidden="true">S</span>
+      <span class="brand-copy"><strong>STEAM GRAPH ANALYTICS</strong><small>STUDENT B · RESEARCH WORKSPACE</small></span>
+    </a>
+    <nav class="top-nav" aria-label="Workspace navigation">
+      <a class="active" href="#explorer" aria-current="page">Graph explorer</a>
+      <a href="#saved-recommendations">Saved recommendations</a>
+    </nav>
+    <div class="workspace-status">
+      <div id="status" class="status"><span class="pulse" aria-hidden="true"></span> Loading verified graph data…</div>
+      <div class="top-counts" aria-label="Visible graph totals"><span id="visible-count">0 nodes</span><span id="edge-count">0 edges</span></div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="page-heading" aria-labelledby="page-title">
+      <div>
+        <span class="page-kicker">NETWORK RESEARCH / EXPLORATION</span>
+        <h1 id="page-title">Explore the Steam graph</h1>
+        <p>Move between shared audiences, reciprocal connections and game metadata.</p>
+      </div>
+      <div class="heading-note"><span class="heading-marker"></span><span>VERIFIED STUDENT B EXPORTS<br>LOCAL INTERACTIVE VIEW</span><button id="presentation-toggle" class="secondary presentation-toggle" aria-pressed="false">Presentation mode</button></div>
+    </section>
+
+    <aside class="panel controls" aria-label="Graph exploration controls">
+      <div class="panel-heading"><span class="panel-index">01</span><div><strong>Explore</strong><small>Graph controls</small></div></div>
+      <section class="control-section"><label class="section-label" for="graph-select">GRAPH VIEW</label>
+        <select id="graph-select"><option value="behavioral">Behavioral · directed</option><option value="reciprocal">Behavioral · reciprocal</option><option value="metadata">Metadata relationships</option></select>
+        <p id="graph-caption" class="muted"></p>
+      </section>
+      <div id="search-home"><section id="search-section" class="control-section"><label class="section-label" for="search">FIND A GAME OR METADATA NODE</label>
+        <div class="search-row"><input id="search" type="search" placeholder="Name or AppID…" autocomplete="off"><button id="search-button" class="icon-button" title="Search" aria-label="Search">⌕</button><button id="clear-search" class="icon-button clear-search" title="Clear search" aria-label="Clear search">×</button></div>
+        <div id="search-results" class="search-results" role="listbox"></div>
+      </section></div>
+      <section class="control-section"><div class="label-line"><label class="section-label" for="community-select">COMMUNITY</label><button id="clear-community" class="text-button">Clear</button></div>
+        <select id="community-select"><option value="">All communities</option></select>
+        <small id="community-note" class="muted"></small>
+        <div id="community-explorer" class="community-explorer" hidden><div id="community-summary" class="community-summary"></div><label class="section-label" for="community-member-select">MEMBER EXPLORER</label><select id="community-member-select" aria-label="Select a community member"><option value="">Choose a saved member…</option></select><small class="muted">Select a listed node to inspect its saved attributes and connections.</small></div>
+      </section>
+      <section class="control-section"><label class="section-label" for="density">EDGE DENSITY <span id="density-label">100%</span></label><input id="density" type="range" min="5" max="100" value="100"><div class="range-hints"><span>fewer</span><span>all edges</span></div></section>
+      <section class="control-section toggle-stack">
+        <label><input id="show-edges" type="checkbox" checked> Show edges</label>
+        <label><input id="show-labels" type="checkbox"> Show node labels</label>
+        <label><input id="animate" type="checkbox" checked> Motion effects</label>
+        <small id="motion-note" class="muted">Smooth graph transitions · disable for reduced motion</small>
+      </section>
+      <section class="control-section"><label class="section-label" for="layout">LAYOUT</label><div class="control-row"><select id="layout"><option value="force">Force-directed</option><option value="radial">Radial</option><option value="grid">Grid</option></select><button id="relayout" class="secondary">Re-layout</button></div></section>
+      <section class="control-section"><label class="section-label" for="node-size">NODE SIZE</label><select id="node-size"><option value="pagerank" selected>PageRank</option><option value="degree">Degree</option><option value="uniform">Uniform</option></select></section>
+      <section class="control-section button-row"><button id="fit" class="secondary">Fit graph</button><button id="reset" class="secondary">Reset view</button></section>
+      <section class="control-section"><div class="section-label">LEGEND</div><div id="legend" class="legend"></div></section>
+      <section class="control-section recommendations" id="saved-recommendations"><div class="section-label">SAVED TEST-RECOVERY EXAMPLES</div>
+        <select id="recommendation-user" aria-label="Choose masked example"></select>
+        <small id="recommendation-context" class="muted"></small>
+        <div id="recommendation-list" class="recommendation-list"></div>
+        <small class="muted">Saved test-recovery rankings only. Raw user IDs and test labels are not shown. Scores come from sampled-candidate ranking and are not calibrated population play probabilities.</small>
+      </section>
+      <footer>Local data · no external services</footer>
+    </aside>
+
+    <section class="canvas-wrap" id="explorer" aria-label="Interactive graph workspace">
+      <div class="canvas-toolbar"><div class="canvas-heading"><span class="eyebrow">NETWORK VIEW</span><strong id="view-title">Behavioral · directed</strong><small id="view-subtitle">Loading subset…</small></div><div id="presentation-controls" class="presentation-controls"><label for="presentation-graph-select" class="sr-only">Graph view</label><select id="presentation-graph-select" aria-label="Graph view"><option value="behavioral">Behavioral · directed</option><option value="reciprocal">Behavioral · reciprocal</option><option value="metadata">Metadata relationships</option></select></div><div class="zoom-controls"><button id="zoom-in" title="Zoom in" aria-label="Zoom in">+</button><button id="zoom-out" title="Zoom out" aria-label="Zoom out">−</button></div></div>
+      <div id="presentation-legend" class="presentation-legend" aria-label="Graph legend"></div>
+      <canvas id="graph" aria-label="Interactive network graph"></canvas>
+      <div id="graph-tooltip" class="graph-tooltip" role="tooltip" hidden><strong></strong><small></small></div>
+      <div class="canvas-hint">Drag nodes to rearrange · drag empty space to pan · scroll to zoom · click a node to inspect</div>
+      <div id="toast" class="toast" aria-live="polite"></div>
+    </section>
+
+    <aside id="details" class="panel details" aria-label="Selected node details">
+      <section id="graph-overview" class="graph-overview" aria-label="Graph overview"></section>
+      <div class="detail-head"><div><span class="panel-index">02</span><span class="eyebrow">NODE INSPECTOR</span></div><button id="close-details" class="text-button">Clear</button></div>
+      <div id="detail-content" class="detail-content"><div class="empty-state"><span>◉</span><strong>Select a node</strong><small>Saved attributes, graph connections and neighborhood controls will appear here.</small></div></div>
+    </aside>
+  </main>
+  <script src="app.js" defer></script>
+</body>
+</html>

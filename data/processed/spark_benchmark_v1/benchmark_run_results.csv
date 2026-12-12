@@ -1,0 +1,7 @@
+method,run,runtime_seconds,result_rows,result_equal
+DataFrame,1,1.082506,2675,True
+SQL,1,1.080956,2675,True
+SQL,2,1.083227,2675,True
+DataFrame,2,1.050876,2675,True
+DataFrame,3,1.066287,2675,True
+SQL,3,1.06238,2675,True

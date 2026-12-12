@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "spark_version": "4.2.0",
+  "master": "local[2]",
+  "driver_memory": "4g",
+  "shuffle_partitions": 8,
+  "input_path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet",
+  "output_dir": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\sql_dataframe_validation_v1",
+  "summary_checks": {
+    "total_interactions": {
+      "dataframe": 95208806,
+      "sql": 95208806,
+      "equal": true
+    },
+    "distinct_users": {
+      "dataframe": 3908744,
+      "sql": 3908744,
+      "equal": true
+    },
+    "distinct_games": {
+      "dataframe": 2675,
+      "sql": 2675,
+      "equal": true
+    }
+  },
+  "checks": {
+    "summary_equal": true,
+    "dataframe_only_rows": 0,
+    "sql_only_rows": 0,
+    "popularity_equal": true,
+    "top20_equal": true
+  }
+}

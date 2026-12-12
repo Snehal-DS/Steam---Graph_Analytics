@@ -1,0 +1,82 @@
+{
+  "status": "FAILED",
+  "created_utc": "2026-12-11T13:58:17.221532+00:00",
+  "run_mode": "pilot",
+  "config_path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\Student_B_Graph_Analytics\\config\\probabilistic_recommender_v1.json",
+  "output_dir": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\Student_B_Graph_Analytics\\probabilistic_recommender_pilot_v1",
+  "source_hashes": {
+    "runner": "1428a7dfb13040362d3345e6d2417bca6ab77ad8bc3495b8621d6574b0960499",
+    "config": "d673df12009c537f05bccce7677db83781d17cbe19677db74567fe0ffec66365"
+  },
+  "inputs": {
+    "l1_parquet": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet",
+    "l2_parquet": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l2_game_metadata_parquet",
+    "shared_audience_edges": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\shared_audience_baseline_v1\\top_shared_audience_game_pairs_parquet",
+    "directed_graph_edges": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\Student_B_Graph_Analytics\\behavioral_graph_v1\\edges_parquet",
+    "graph_build_report": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\Student_B_Graph_Analytics\\behavioral_graph_v1\\behavioral_graph_build_report.json",
+    "metadata_context_edges": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\stage_a_metadata_context_v3\\directed_edge_metadata_jaccard_parquet",
+    "metadata_context_report": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\stage_a_metadata_context_v3\\run_report.json",
+    "v8_scores": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\stage_a_variant_a_equivalence_v8\\variant_a_eligible_candidate_scores_parquet",
+    "v8_top20": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\stage_a_variant_a_equivalence_v8\\variant_a_top20_parquet",
+    "v8_report": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\stage_a_variant_a_equivalence_v8\\run_report.json",
+    "validation_game": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\external\\scgrec\\steam_data\\valid_data\\valid_game.txt",
+    "validation_time": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\external\\scgrec\\steam_data\\valid_data\\valid_time.txt",
+    "test_game": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\external\\scgrec\\steam_data\\test_data\\test_game.txt",
+    "test_time": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\external\\scgrec\\steam_data\\test_data\\test_time.txt",
+    "output_root": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\Student_B_Graph_Analytics"
+  },
+  "probability_interpretation": "sampled-candidate interaction probabilities/scores; not calibrated population-level play probabilities",
+  "runtime_temp_path": "C:\\NAACOD~1\\CODESK~1\\ADVBIG~1\\STEAM-~1\\data\\PROCES~1\\STUDEN~1\\PROBAB~1\\LAUNCH~1",
+  "runtime": {
+    "spark_version": "4.2.0",
+    "python": "3.13.7",
+    "java_home": "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot",
+    "os": "Windows-11-10.0.26300-SP0",
+    "spark_version_expected": "4.2.0",
+    "master": "local[2]",
+    "driver_memory": "4g",
+    "shuffle_partitions": 8,
+    "adaptive_enabled": true,
+    "driver_host": "127.0.0.1",
+    "driver_bind_address": "127.0.0.1",
+    "local_ip": "127.0.0.1"
+  },
+  "schemas": {
+    "l1": "struct<user_id:string,app_id:int,play_time:bigint>",
+    "baseline_edges": "struct<source_app_id:int,candidate_app_id:int,shared_users:bigint,co_purchase_score:double,neighbor_rank:int>",
+    "graph_edges": "struct<src:string,dst:string,weight:double,src_app_id:bigint,dst_app_id:bigint,is_reverse_synthesized:boolean,source_rank:int>",
+    "context_edges": "struct<src_app_id:int,dst_app_id:int,weight:double,source_rank:int,metadata_jaccard:double,has_source_metadata:boolean,has_destination_metadata:boolean>"
+  },
+  "artifact_lineage": {
+    "v8_status": "COMPLETED",
+    "v8_candidate_pairs": 9836175,
+    "metadata_context_status": "COMPLETED",
+    "metadata_context_formula": null
+  },
+  "graph_membership_preflight": {
+    "membership_expression": "pmod(xxhash64(user_id),39)==0 using Spark built-in default hash seed",
+    "explicit_hash_seed": null,
+    "current_l1_graph_builder_users": 100302,
+    "documented_graph_builder_users": 100302,
+    "graph_contributing_user_ids_saved": false,
+    "membership_claim": "Predicate and count match; exact historical member identity is not independently proven because no member manifest exists.",
+    "edge_key_differences": {
+      "shared_only": 0,
+      "graph_only": 0
+    },
+    "edge_weight_or_rank_mismatches": 0,
+    "edge_equivalence_passed": true
+  },
+  "training_cohort": {
+    "pool_users_outside_graph_sample": 3808442,
+    "requested_training_users": 25000,
+    "selected_training_users": 25000,
+    "graph_builder_overlap_users": 0,
+    "ordering_hash": "sha2(user_id,256)",
+    "secondary_order": "user_id ascending",
+    "graph_membership_predicate": "pmod(xxhash64(user_id),39)==0",
+    "selection_is_deterministic": true
+  },
+  "error": "PySparkValueError: [CANNOT_CONVERT_COLUMN_INTO_BOOL] Cannot convert column into bool: please use '&' for 'and', '|' for 'or', '~' for 'not' when building DataFrame boolean expressions.",
+  "runtime_seconds": 40.831
+}

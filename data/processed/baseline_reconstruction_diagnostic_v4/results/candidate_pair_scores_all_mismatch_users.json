@@ -1,0 +1,312 @@
+{
+  "users": [
+    "76561198011181634",
+    "76561198024021870",
+    "76561198031040662",
+    "76561198034814358",
+    "76561198035384730",
+    "76561198037750005"
+  ],
+  "app_ids": [
+    31110,
+    31120
+  ],
+  "rows": {
+    "A_original_8": [
+      {
+        "user_id": "76561198024021870",
+        "rank": 8,
+        "candidate_app_id": 31120,
+        "recommendation_score": 1.3897612311675607
+      },
+      {
+        "user_id": "76561198024021870",
+        "rank": 9,
+        "candidate_app_id": 31110,
+        "recommendation_score": 1.3897612311675605
+      },
+      {
+        "user_id": "76561198035384730",
+        "rank": 12,
+        "candidate_app_id": 31110,
+        "recommendation_score": 1.3897612311675607
+      },
+      {
+        "user_id": "76561198035384730",
+        "rank": 13,
+        "candidate_app_id": 31120,
+        "recommendation_score": 1.3897612311675605
+      },
+      {
+        "user_id": "76561198031040662",
+        "rank": 4,
+        "candidate_app_id": 31120,
+        "recommendation_score": 1.3897612311675605
+      },
+      {
+        "user_id": "76561198031040662",
+        "rank": 5,
+        "candidate_app_id": 31110,
+        "recommendation_score": 1.3897612311675602
+      },
+      {
+        "user_id": "76561198034814358",
+        "rank": 5,
+        "candidate_app_id": 31110,
+        "recommendation_score": 1.0421767933736317
+      },
+      {
+        "user_id": "76561198034814358",
+        "rank": 6,
+        "candidate_app_id": 31120,
+        "recommendation_score": 1.0421767933736317
+      },
+      {
+        "user_id": "76561198011181634",
+        "rank": 15,
+        "candidate_app_id": 31110,
+        "recommendation_score": 1.1642758581467523
+      },
+      {
+        "user_id": "76561198011181634",
+        "rank": 16,
+        "candidate_app_id": 31120,
+        "recommendation_score": 1.1642758581467523
+      },
+      {
+        "user_id": "76561198037750005",
+        "rank": 7,
+        "candidate_app_id": 31120,
+        "recommendation_score": 1.3897612311675607
+      },
+      {
+        "user_id": "76561198037750005",
+        "rank": 8,
+        "candidate_app_id": 31110,
+        "recommendation_score": 1.3897612311675605
+      }
+    ],
+    "B_original_16": [
+      {
+        "user_id": "76561198024021870",
+        "rank": 8,
+        "candidate_app_id": 31120,
+        "recommendation_score": 1.3897612311675607
+      },
+      {
+        "user_id": "76561198024021870",
+        "rank": 9,
+        "candidate_app_id": 31110,
+        "recommendation_score": 1.3897612311675605
+      },
+      {
+        "user_id": "76561198035384730",
+        "rank": 12,
+        "candidate_app_id": 31110,
+        "recommendation_score": 1.3897612311675607
+      },
+      {
+        "user_id": "76561198035384730",
+        "rank": 13,
+        "candidate_app_id": 31120,
+        "recommendation_score": 1.3897612311675605
+      },
+      {
+        "user_id": "76561198031040662",
+        "rank": 4,
+        "candidate_app_id": 31120,
+        "recommendation_score": 1.3897612311675605
+      },
+      {
+        "user_id": "76561198031040662",
+        "rank": 5,
+        "candidate_app_id": 31110,
+        "recommendation_score": 1.3897612311675602
+      },
+      {
+        "user_id": "76561198034814358",
+        "rank": 5,
+        "candidate_app_id": 31110,
+        "recommendation_score": 1.0421767933736317
+      },
+      {
+        "user_id": "76561198034814358",
+        "rank": 6,
+        "candidate_app_id": 31120,
+        "recommendation_score": 1.0421767933736317
+      },
+      {
+        "user_id": "76561198011181634",
+        "rank": 15,
+        "candidate_app_id": 31110,
+        "recommendation_score": 1.1642758581467523
+      },
+      {
+        "user_id": "76561198011181634",
+        "rank": 16,
+        "candidate_app_id": 31120,
+        "recommendation_score": 1.1642758581467523
+      },
+      {
+        "user_id": "76561198037750005",
+        "rank": 7,
+        "candidate_app_id": 31120,
+        "recommendation_score": 1.3897612311675607
+      },
+      {
+        "user_id": "76561198037750005",
+        "rank": 8,
+        "candidate_app_id": 31110,
+        "recommendation_score": 1.3897612311675605
+      }
+    ],
+    "C_stage_a_preflight_16": [
+      {
+        "user_id": "76561198035384730",
+        "rank": 12,
+        "candidate_app_id": 31120,
+        "recommendation_score": 1.3897612311675607
+      },
+      {
+        "user_id": "76561198035384730",
+        "rank": 13,
+        "candidate_app_id": 31110,
+        "recommendation_score": 1.3897612311675605
+      },
+      {
+        "user_id": "76561198031040662",
+        "rank": 4,
+        "candidate_app_id": 31110,
+        "recommendation_score": 1.3897612311675607
+      },
+      {
+        "user_id": "76561198031040662",
+        "rank": 5,
+        "candidate_app_id": 31120,
+        "recommendation_score": 1.3897612311675607
+      },
+      {
+        "user_id": "76561198011181634",
+        "rank": 15,
+        "candidate_app_id": 31110,
+        "recommendation_score": 1.1642758581467523
+      },
+      {
+        "user_id": "76561198011181634",
+        "rank": 16,
+        "candidate_app_id": 31120,
+        "recommendation_score": 1.1642758581467523
+      },
+      {
+        "user_id": "76561198037750005",
+        "rank": 7,
+        "candidate_app_id": 31110,
+        "recommendation_score": 1.3897612311675607
+      },
+      {
+        "user_id": "76561198037750005",
+        "rank": 8,
+        "candidate_app_id": 31120,
+        "recommendation_score": 1.3897612311675605
+      },
+      {
+        "user_id": "76561198024021870",
+        "rank": 8,
+        "candidate_app_id": 31120,
+        "recommendation_score": 1.3897612311675607
+      },
+      {
+        "user_id": "76561198024021870",
+        "rank": 9,
+        "candidate_app_id": 31110,
+        "recommendation_score": 1.3897612311675605
+      },
+      {
+        "user_id": "76561198034814358",
+        "rank": 5,
+        "candidate_app_id": 31120,
+        "recommendation_score": 1.0421767933736317
+      },
+      {
+        "user_id": "76561198034814358",
+        "rank": 6,
+        "candidate_app_id": 31110,
+        "recommendation_score": 1.0421767933736314
+      }
+    ],
+    "saved_baseline": [
+      {
+        "user_id": "76561198024021870",
+        "rank": 8,
+        "app_id": 31110,
+        "recommendation_score": 1.3897612311675607
+      },
+      {
+        "user_id": "76561198024021870",
+        "rank": 9,
+        "app_id": 31120,
+        "recommendation_score": 1.3897612311675607
+      },
+      {
+        "user_id": "76561198031040662",
+        "rank": 4,
+        "app_id": 31120,
+        "recommendation_score": 1.3897612311675607
+      },
+      {
+        "user_id": "76561198031040662",
+        "rank": 5,
+        "app_id": 31110,
+        "recommendation_score": 1.3897612311675605
+      },
+      {
+        "user_id": "76561198034814358",
+        "rank": 5,
+        "app_id": 31110,
+        "recommendation_score": 1.0421767933736317
+      },
+      {
+        "user_id": "76561198034814358",
+        "rank": 6,
+        "app_id": 31120,
+        "recommendation_score": 1.0421767933736317
+      },
+      {
+        "user_id": "76561198035384730",
+        "rank": 12,
+        "app_id": 31120,
+        "recommendation_score": 1.3897612311675607
+      },
+      {
+        "user_id": "76561198035384730",
+        "rank": 13,
+        "app_id": 31110,
+        "recommendation_score": 1.3897612311675605
+      },
+      {
+        "user_id": "76561198011181634",
+        "rank": 15,
+        "app_id": 31120,
+        "recommendation_score": 1.1642758581467525
+      },
+      {
+        "user_id": "76561198011181634",
+        "rank": 16,
+        "app_id": 31110,
+        "recommendation_score": 1.1642758581467523
+      },
+      {
+        "user_id": "76561198037750005",
+        "rank": 7,
+        "app_id": 31120,
+        "recommendation_score": 1.3897612311675607
+      },
+      {
+        "user_id": "76561198037750005",
+        "rank": 8,
+        "app_id": 31110,
+        "recommendation_score": 1.3897612311675605
+      }
+    ]
+  }
+}

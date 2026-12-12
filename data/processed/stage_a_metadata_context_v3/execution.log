@@ -1,0 +1,15 @@
+2026-12-06 20:33:49,896 | INFO | Preflight passed: edge equivalence, publisher checks, keyed split integrity.
+2026-12-06 20:36:29,755 | INFO | Alpha-zero full candidate-score and Top-20 equivalence passed; validation tuning may begin.
+2026-12-06 20:36:58,245 | INFO | Validation alpha=0.0 NDCG@20=0.4819566893 Recall@20=0.6560288071
+2026-12-06 20:37:05,162 | INFO | Validation alpha=0.1 NDCG@20=0.4853490421 Recall@20=0.6607173972
+2026-12-06 20:37:12,247 | INFO | Validation alpha=0.2 NDCG@20=0.4876472150 Recall@20=0.6636515091
+2026-12-06 20:37:19,268 | INFO | Validation alpha=0.3 NDCG@20=0.4894061867 Recall@20=0.6661594590
+2026-12-06 20:37:26,187 | INFO | Validation alpha=0.4 NDCG@20=0.4907313349 Recall@20=0.6682432270
+2026-12-06 20:37:32,989 | INFO | Validation alpha=0.5 NDCG@20=0.4916622695 Recall@20=0.6696005391
+2026-12-06 20:37:39,744 | INFO | Validation alpha=0.6 NDCG@20=0.4923965820 Recall@20=0.6707874944
+2026-12-06 20:37:46,519 | INFO | Validation alpha=0.7 NDCG@20=0.4927691091 Recall@20=0.6718243728
+2026-12-06 20:37:53,284 | INFO | Validation alpha=0.8 NDCG@20=0.4930637037 Recall@20=0.6726017107
+2026-12-06 20:37:59,949 | INFO | Validation alpha=0.9 NDCG@20=0.4930799641 Recall@20=0.6729243654
+2026-12-06 20:38:06,703 | INFO | Validation alpha=1.0 NDCG@20=0.4930462165 Recall@20=0.6730201422
+2026-12-06 20:38:06,707 | INFO | Alpha frozen at 0.9 from validation NDCG@20.
+2026-12-06 20:40:17,067 | INFO | Stage A v3 completed. Selected alpha=0.9 from validation NDCG@20; test enhanced NDCG@20=0.49311841, Recall@20=0.67451375

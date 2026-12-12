@@ -1,0 +1,34 @@
+2026-12-06 18:56:56,592 | ERROR | Exact-equivalence gate stopped: [UNRESOLVED_COLUMN.WITH_SUGGESTION] A column, variable, or function parameter with name `b`.`shared_users` cannot be resolved. Did you mean one of the following? [`a`.`shared_users`, `a`.`dst`, `a`.`src`, `a`.`rank`, `b`.`rank`]. SQLSTATE: 42703;
+'Filter '`!`('`=`(shared_users#31L, 'b.shared_users))
++- Project [src#29L, dst#30L, shared_users#31L, weight#32, rank#33, weight#37, rank#38]
+   +- Join Inner, ((src#29L = src#35L) AND (dst#30L = dst#36L))
+      :- SubqueryAlias a
+      :  +- Project [cast(source_app_id#4 as bigint) AS src#29L, cast(candidate_app_id#5 as bigint) AS dst#30L, cast(shared_users#6L as bigint) AS shared_users#31L, cast(co_purchase_score#7 as double) AS weight#32, cast(neighbor_rank#8 as int) AS rank#33]
+      :     +- Relation [source_app_id#4,candidate_app_id#5,shared_users#6L,co_purchase_score#7,neighbor_rank#8] parquet
+      +- SubqueryAlias b
+         +- Project [cast(src_app_id#12L as bigint) AS src#35L, cast(dst_app_id#13L as bigint) AS dst#36L, cast(weight#11 as double) AS weight#37, cast(source_rank#15 as int) AS rank#38]
+            +- Relation [src#9,dst#10,weight#11,src_app_id#12L,dst_app_id#13L,is_reverse_synthesized#14,source_rank#15] parquet
+Traceback (most recent call last):
+  File "C:\Naa Code\Code SK SEM 5\Adv Big Data Tools\Steam - Graph_Analytics\src\run_stage_a_variant_a_equivalence_v4.py", line 279, in main
+    edge_check = compare_edge_tables(saved_edges, graph_edges)
+  File "C:\Naa Code\Code SK SEM 5\Adv Big Data Tools\Steam - Graph_Analytics\src\run_stage_a_variant_a_equivalence_v4.py", line 135, in compare_edge_tables
+    shared = both.filter(F.col("a.shared_users") != F.col("b.shared_users")).count()
+             ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Naa Code\Code SK SEM 5\Adv Big Data Tools\Steam - Graph_Analytics\.venv_graphframes\Lib\site-packages\pyspark\sql\classic\dataframe.py", line 1120, in filter
+    jdf = self._jdf.filter(condition._jc)
+  File "C:\Naa Code\Code SK SEM 5\Adv Big Data Tools\Steam - Graph_Analytics\.venv_graphframes\Lib\site-packages\py4j\java_gateway.py", line 1362, in __call__
+    return_value = get_return_value(
+        answer, self.gateway_client, self.target_id, self.name)
+  File "C:\Naa Code\Code SK SEM 5\Adv Big Data Tools\Steam - Graph_Analytics\.venv_graphframes\Lib\site-packages\pyspark\errors\exceptions\captured.py", line 257, in deco
+    raise converted from None
+pyspark.errors.exceptions.captured.AnalysisException: [UNRESOLVED_COLUMN.WITH_SUGGESTION] A column, variable, or function parameter with name `b`.`shared_users` cannot be resolved. Did you mean one of the following? [`a`.`shared_users`, `a`.`dst`, `a`.`src`, `a`.`rank`, `b`.`rank`]. SQLSTATE: 42703;
+'Filter '`!`('`=`(shared_users#31L, 'b.shared_users))
++- Project [src#29L, dst#30L, shared_users#31L, weight#32, rank#33, weight#37, rank#38]
+   +- Join Inner, ((src#29L = src#35L) AND (dst#30L = dst#36L))
+      :- SubqueryAlias a
+      :  +- Project [cast(source_app_id#4 as bigint) AS src#29L, cast(candidate_app_id#5 as bigint) AS dst#30L, cast(shared_users#6L as bigint) AS shared_users#31L, cast(co_purchase_score#7 as double) AS weight#32, cast(neighbor_rank#8 as int) AS rank#33]
+      :     +- Relation [source_app_id#4,candidate_app_id#5,shared_users#6L,co_purchase_score#7,neighbor_rank#8] parquet
+      +- SubqueryAlias b
+         +- Project [cast(src_app_id#12L as bigint) AS src#35L, cast(dst_app_id#13L as bigint) AS dst#36L, cast(weight#11 as double) AS weight#37, cast(source_rank#15 as int) AS rank#38]
+            +- Relation [src#9,dst#10,weight#11,src_app_id#12L,dst_app_id#13L,is_reverse_synthesized#14,source_rank#15] parquet
+

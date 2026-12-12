@@ -1,0 +1,163 @@
+{
+  "l2": {
+    "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l2_game_metadata_parquet",
+    "schema": [
+      {
+        "column": "app_id",
+        "data_type": "int",
+        "nullable": "True"
+      },
+      {
+        "column": "name",
+        "data_type": "string",
+        "nullable": "True"
+      },
+      {
+        "column": "type",
+        "data_type": "string",
+        "nullable": "True"
+      },
+      {
+        "column": "price",
+        "data_type": "double",
+        "nullable": "True"
+      },
+      {
+        "column": "release_date",
+        "data_type": "timestamp",
+        "nullable": "True"
+      },
+      {
+        "column": "metadata_attr_1",
+        "data_type": "string",
+        "nullable": "True"
+      },
+      {
+        "column": "metadata_attr_2",
+        "data_type": "string",
+        "nullable": "True"
+      },
+      {
+        "column": "metadata_attr_3",
+        "data_type": "string",
+        "nullable": "True"
+      },
+      {
+        "column": "genres",
+        "data_type": "array<string>",
+        "nullable": "True"
+      },
+      {
+        "column": "publishers",
+        "data_type": "array<string>",
+        "nullable": "True"
+      }
+    ],
+    "required_columns": [
+      "app_id",
+      "name",
+      "genres",
+      "publishers"
+    ],
+    "missing_columns": [],
+    "row_count": 2238,
+    "distinct_app_ids": 2238,
+    "null_app_ids": 0,
+    "null_names": 0
+  },
+  "shared_audience_edges": {
+    "path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\shared_audience_baseline_v1\\top_shared_audience_game_pairs_parquet",
+    "schema": [
+      {
+        "column": "source_app_id",
+        "data_type": "int",
+        "nullable": "True"
+      },
+      {
+        "column": "candidate_app_id",
+        "data_type": "int",
+        "nullable": "True"
+      },
+      {
+        "column": "shared_users",
+        "data_type": "bigint",
+        "nullable": "True"
+      },
+      {
+        "column": "co_purchase_score",
+        "data_type": "double",
+        "nullable": "True"
+      },
+      {
+        "column": "neighbor_rank",
+        "data_type": "int",
+        "nullable": "True"
+      }
+    ],
+    "sample_rows": [
+      {
+        "source_app_id": 80,
+        "candidate_app_id": 100,
+        "shared_users": 27510,
+        "co_purchase_score": 0.4987400061639986,
+        "neighbor_rank": 1
+      },
+      {
+        "source_app_id": 80,
+        "candidate_app_id": 10,
+        "shared_users": 27521,
+        "co_purchase_score": 0.414535321584576,
+        "neighbor_rank": 2
+      },
+      {
+        "source_app_id": 80,
+        "candidate_app_id": 30,
+        "shared_users": 20765,
+        "co_purchase_score": 0.3471769406965274,
+        "neighbor_rank": 3
+      },
+      {
+        "source_app_id": 80,
+        "candidate_app_id": 40,
+        "shared_users": 20639,
+        "co_purchase_score": 0.34680983347616406,
+        "neighbor_rank": 4
+      },
+      {
+        "source_app_id": 80,
+        "candidate_app_id": 60,
+        "shared_users": 20547,
+        "co_purchase_score": 0.3457461129433937,
+        "neighbor_rank": 5
+      }
+    ],
+    "configured_mapping": {
+      "src": "source_app_id",
+      "dst": "candidate_app_id",
+      "weight": "co_purchase_score"
+    },
+    "mapping_missing_roles": [],
+    "mapping_invalid_columns": [],
+    "status": "VALIDATED_WITH_REPORTED_COUNTS",
+    "row_count": 125062,
+    "distinct_directed_pairs": 125062,
+    "null_endpoint_rows": 0,
+    "self_loop_rows": 0,
+    "invalid_weight_rows": 0,
+    "duplicate_directed_pairs": 0,
+    "directed_pairs_missing_reverse": 74864,
+    "is_fully_bidirectional": false,
+    "unique_endpoint_games": 2527,
+    "endpoints_without_l2_metadata": 399,
+    "weight_summary": {
+      "min_weight": 2.2899015342340278e-05,
+      "max_weight": 0.5,
+      "mean_weight": 0.08796826238411445
+    },
+    "weight_bounds_checked": {
+      "minimum": 0.0,
+      "maximum": 0.5
+    }
+  },
+  "validation_status": "PASS"
+}

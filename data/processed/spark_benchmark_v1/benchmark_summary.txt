@@ -1,0 +1,21 @@
+SPARK DATAFRAME VS SQL PERFORMANCE BENCHMARK
+============================================
+
+Spark version: 4.2.0
+Master: local[2]
+Driver memory: 4g
+Shuffle partitions: 8
+Hardware: {'os': 'Windows-11-10.0.26300-SP0', 'processor': 'Intel64 Family 6 Model 183 Stepping 1, GenuineIntel', 'logical_cpus': 28, 'total_ram_gb': 15.73}
+Input interactions: 95208806
+Warm-up runs: 1 per method
+Measured runs: 3 per method
+
+DataFrame runtimes: 1.082506s, 1.050876s, 1.066287s
+DataFrame median: 1.066287 seconds
+
+SQL runtimes: 1.080956s, 1.083227s, 1.062380s
+SQL median: 1.080956 seconds
+
+Faster median result: DataFrame
+Median runtime ratio: 1.014x
+Note: Local execution only (2 threads); not a multi-node cluster scaling test.

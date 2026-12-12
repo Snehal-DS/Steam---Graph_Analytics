@@ -1,0 +1,270 @@
+{
+  "status": "PILOT_COMPLETED",
+  "created_utc": "2026-12-11T14:08:07.344511+00:00",
+  "run_mode": "pilot",
+  "config_path": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\Student_B_Graph_Analytics\\config\\probabilistic_recommender_v1.json",
+  "output_dir": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\Student_B_Graph_Analytics\\probabilistic_recommender_pilot_v2",
+  "source_hashes": {
+    "runner": "1a13dfc964f77ae27f812332f416341aa057e5f60381c6ac08e38f90bfb7a516",
+    "config": "d673df12009c537f05bccce7677db83781d17cbe19677db74567fe0ffec66365"
+  },
+  "inputs": {
+    "l1_parquet": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l1_train_parquet",
+    "l2_parquet": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l2_game_metadata_parquet",
+    "shared_audience_edges": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\shared_audience_baseline_v1\\top_shared_audience_game_pairs_parquet",
+    "directed_graph_edges": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\Student_B_Graph_Analytics\\behavioral_graph_v1\\edges_parquet",
+    "graph_build_report": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\Student_B_Graph_Analytics\\behavioral_graph_v1\\behavioral_graph_build_report.json",
+    "metadata_context_edges": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\stage_a_metadata_context_v3\\directed_edge_metadata_jaccard_parquet",
+    "metadata_context_report": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\stage_a_metadata_context_v3\\run_report.json",
+    "v8_scores": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\stage_a_variant_a_equivalence_v8\\variant_a_eligible_candidate_scores_parquet",
+    "v8_top20": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\stage_a_variant_a_equivalence_v8\\variant_a_top20_parquet",
+    "v8_report": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\stage_a_variant_a_equivalence_v8\\run_report.json",
+    "validation_game": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\external\\scgrec\\steam_data\\valid_data\\valid_game.txt",
+    "validation_time": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\external\\scgrec\\steam_data\\valid_data\\valid_time.txt",
+    "test_game": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\external\\scgrec\\steam_data\\test_data\\test_game.txt",
+    "test_time": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\external\\scgrec\\steam_data\\test_data\\test_time.txt",
+    "output_root": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\Student_B_Graph_Analytics"
+  },
+  "probability_interpretation": "sampled-candidate interaction probabilities/scores; not calibrated population-level play probabilities",
+  "runtime_temp_path": "C:\\NAACOD~1\\CODESK~1\\ADVBIG~1\\STEAM-~1\\data\\PROCES~1\\STUDEN~1\\PROBAB~4\\LAUNCH~1",
+  "runtime": {
+    "spark_version": "4.2.0",
+    "python": "3.13.7",
+    "java_home": "C:\\Program Files\\Eclipse Adoptium\\jdk-17.0.20.101-hotspot",
+    "os": "Windows-11-10.0.26300-SP0",
+    "spark_version_expected": "4.2.0",
+    "master": "local[2]",
+    "driver_memory": "4g",
+    "shuffle_partitions": 8,
+    "adaptive_enabled": true,
+    "driver_host": "127.0.0.1",
+    "driver_bind_address": "127.0.0.1",
+    "local_ip": "127.0.0.1"
+  },
+  "schemas": {
+    "l1": "struct<user_id:string,app_id:int,play_time:bigint>",
+    "baseline_edges": "struct<source_app_id:int,candidate_app_id:int,shared_users:bigint,co_purchase_score:double,neighbor_rank:int>",
+    "graph_edges": "struct<src:string,dst:string,weight:double,src_app_id:bigint,dst_app_id:bigint,is_reverse_synthesized:boolean,source_rank:int>",
+    "context_edges": "struct<src_app_id:int,dst_app_id:int,weight:double,source_rank:int,metadata_jaccard:double,has_source_metadata:boolean,has_destination_metadata:boolean>"
+  },
+  "artifact_lineage": {
+    "v8_status": "COMPLETED",
+    "v8_candidate_pairs": 9836175,
+    "metadata_context_status": "COMPLETED",
+    "metadata_context_formula": null
+  },
+  "graph_membership_preflight": {
+    "membership_expression": "pmod(xxhash64(user_id),39)==0 using Spark built-in default hash seed",
+    "explicit_hash_seed": null,
+    "current_l1_graph_builder_users": 100302,
+    "documented_graph_builder_users": 100302,
+    "graph_contributing_user_ids_saved": false,
+    "membership_claim": "Predicate and count match; exact historical member identity is not independently proven because no member manifest exists.",
+    "edge_key_differences": {
+      "shared_only": 0,
+      "graph_only": 0
+    },
+    "edge_weight_or_rank_mismatches": 0,
+    "edge_equivalence_passed": true
+  },
+  "training_cohort": {
+    "pool_users_outside_graph_sample": 3808442,
+    "requested_training_users": 25000,
+    "selected_training_users": 25000,
+    "graph_builder_overlap_users": 0,
+    "ordering_hash": "sha2(user_id,256)",
+    "secondary_order": "user_id ascending",
+    "graph_membership_predicate": "pmod(xxhash64(user_id),39)==0",
+    "selection_is_deterministic": true
+  },
+  "training_examples": {
+    "positive_targets_total": 601612,
+    "positive_targets_covered": 562817,
+    "positive_targets_uncovered": 38795,
+    "positive_target_coverage": 0.9355149165907595,
+    "minimum_coverage_threshold": 0.5,
+    "positive_training_examples": 562817,
+    "negative_training_examples": 2161549,
+    "negatives_per_covered_positive_requested": 4,
+    "negative_sampling_seed": 20261211,
+    "negative_interpretation": "Sampled unobserved items; not confirmed dislikes or population-calibrated Bernoulli outcomes",
+    "target_removed_from_positive_feature_history": true,
+    "all_known_positives_excluded_from_negative_pool": true
+  },
+  "training_feature_scale_diagnostics": {
+    "baseline_B": {
+      "candidate_count": 2724366,
+      "zero_value_percentage": 0.0,
+      "minimum": 4.579907943850329e-05,
+      "maximum": 26.638164322330617,
+      "mean": 1.0066740102989942,
+      "standard_deviation": 1.5629206698787625,
+      "median": 0.3545490700190139,
+      "p90": 2.803043754114378,
+      "p95": 4.085853560452837,
+      "p99": 7.684190702601108
+    },
+    "context_C": {
+      "candidate_count": 2724366,
+      "zero_value_percentage": 20.16817857806183,
+      "minimum": 0.0,
+      "maximum": 12.071614238329186,
+      "mean": 0.3822949686126511,
+      "standard_deviation": 0.8446954794941548,
+      "median": 0.04234008761712549,
+      "p90": 1.2451833351243524,
+      "p95": 2.134802380666836,
+      "p99": 4.062809057670959
+    },
+    "population": "training candidate pairs used for fitting (sampled 1:4 positive/negative design)"
+  },
+  "evaluation_integrity": {
+    "validation_users": 50000,
+    "train_validation_overlapping_pairs": 0,
+    "validation_labels_used_for_training": false,
+    "test_split_read": false
+  },
+  "pilot_alpha_values": [
+    0.0,
+    0.5,
+    1.0
+  ],
+  "pilot_validation_diagnostics_only": true,
+  "validation_metrics_by_alpha": [
+    {
+      "alpha": 0.0,
+      "coefficients": {
+        "alpha": 0.0,
+        "beta_0": -2.676002757968836,
+        "beta_B": 2.0344868163886716,
+        "loss": 0.39057581242625655,
+        "iterations": 4,
+        "projected_gradient_norm": 1.259101363483794e-09,
+        "converged": true
+      },
+      "metrics": {
+        "10": {
+          "precision": 0.08706200000000547,
+          "recall": 0.5812395836944337,
+          "ndcg": 0.4599162443539226,
+          "evaluated_users": 50000
+        },
+        "20": {
+          "precision": 0.05413200000000388,
+          "recall": 0.6560288071232911,
+          "ndcg": 0.48195668932893626,
+          "evaluated_users": 50000
+        }
+      },
+      "probability_diagnostics": {
+        "rows": 9836103,
+        "min_probability": 0.06440712421584291,
+        "max_probability": 0.9615598381746225,
+        "near_zero_probability_rows": 0,
+        "near_one_probability_rows": 0,
+        "all_probabilities_valid": true
+      }
+    },
+    {
+      "alpha": 0.5,
+      "coefficients": {
+        "alpha": 0.5,
+        "beta_0": -2.6728100817161375,
+        "beta_B": 1.6430798348756466,
+        "loss": 0.3687728944953268,
+        "iterations": 4,
+        "projected_gradient_norm": 2.7603600381453394e-09,
+        "converged": true
+      },
+      "metrics": {
+        "10": {
+          "precision": 0.09328800000000612,
+          "recall": 0.5935729168490306,
+          "ndcg": 0.4716218320659011,
+          "evaluated_users": 50000
+        },
+        "20": {
+          "precision": 0.05744000000000418,
+          "recall": 0.6725249729084057,
+          "ndcg": 0.49425634945528596,
+          "evaluated_users": 50000
+        }
+      },
+      "probability_diagnostics": {
+        "rows": 9836103,
+        "min_probability": 0.06459923735642964,
+        "max_probability": 0.999192267890924,
+        "near_zero_probability_rows": 0,
+        "near_one_probability_rows": 0,
+        "all_probabilities_valid": true
+      }
+    },
+    {
+      "alpha": 1.0,
+      "coefficients": {
+        "alpha": 1.0,
+        "beta_0": -2.7070878603941573,
+        "beta_B": 1.341301937403518,
+        "loss": 0.3618008476797353,
+        "iterations": 4,
+        "projected_gradient_norm": 7.455028397530704e-09,
+        "converged": true
+      },
+      "metrics": {
+        "10": {
+          "precision": 0.09292200000000604,
+          "recall": 0.5893318770235165,
+          "ndcg": 0.4686759428630508,
+          "evaluated_users": 50000
+        },
+        "20": {
+          "precision": 0.05788200000000418,
+          "recall": 0.6740229158211438,
+          "ndcg": 0.49292388278231286,
+          "evaluated_users": 50000
+        }
+      },
+      "probability_diagnostics": {
+        "rows": 9836103,
+        "min_probability": 0.06255821217624401,
+        "max_probability": 0.999993315792695,
+        "near_zero_probability_rows": 0,
+        "near_one_probability_rows": 0,
+        "all_probabilities_valid": true
+      }
+    }
+  ],
+  "model_coefficients": [
+    {
+      "alpha": 0.0,
+      "beta_0": -2.676002757968836,
+      "beta_B": 2.0344868163886716,
+      "loss": 0.39057581242625655,
+      "iterations": 4,
+      "projected_gradient_norm": 1.259101363483794e-09,
+      "converged": true
+    },
+    {
+      "alpha": 0.5,
+      "beta_0": -2.6728100817161375,
+      "beta_B": 1.6430798348756466,
+      "loss": 0.3687728944953268,
+      "iterations": 4,
+      "projected_gradient_norm": 2.7603600381453394e-09,
+      "converged": true
+    },
+    {
+      "alpha": 1.0,
+      "beta_0": -2.7070878603941573,
+      "beta_B": 1.341301937403518,
+      "loss": 0.3618008476797353,
+      "iterations": 4,
+      "projected_gradient_norm": 7.455028397530704e-09,
+      "converged": true
+    }
+  ],
+  "validation_candidate_pairs": 9836103,
+  "runtime_seconds": 334.727,
+  "test_labels_read_or_used": false,
+  "note": "Pilot alpha results are diagnostics only; no alpha selection or test evaluation was performed."
+}

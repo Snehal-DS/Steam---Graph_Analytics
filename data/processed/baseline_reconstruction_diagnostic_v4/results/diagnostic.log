@@ -1,0 +1,8 @@
+2026-12-06 18:11:07,172 | INFO | Starting A_original_8 with shuffle partitions=8
+2026-12-06 18:11:48,227 | INFO | A_original_8 edge equivalence passed; edges=125062, sampled_interactions=2436484
+2026-12-06 18:12:35,047 | INFO | Finished A_original_8 scoring
+2026-12-06 18:12:35,047 | INFO | Starting B_original_16 with shuffle partitions=16
+2026-12-06 18:13:21,975 | INFO | B_original_16 edge equivalence passed; edges=125062, sampled_interactions=2436484
+2026-12-06 18:13:47,436 | INFO | Finished B_original_16 scoring
+2026-12-06 18:13:47,437 | INFO | Starting C_stage_a_preflight_16 with shuffle partitions=16
+2026-12-06 18:20:36,212 | INFO | Diagnostic variants completed; no recommendation metrics were evaluated.

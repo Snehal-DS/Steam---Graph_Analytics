@@ -1,0 +1,103 @@
+{
+  "models_by_alpha": [
+    {
+      "alpha": 0.0,
+      "beta_0": -2.676002757968836,
+      "beta_B": 2.0344868163886716,
+      "loss": 0.39057581242625655,
+      "iterations": 4,
+      "projected_gradient_norm": 1.259101363483794e-09,
+      "converged": true
+    },
+    {
+      "alpha": 0.1,
+      "beta_0": -2.6711930871307072,
+      "beta_B": 1.9473081598344388,
+      "loss": 0.3847349311759475,
+      "iterations": 4,
+      "projected_gradient_norm": 1.4167283375523692e-09,
+      "converged": true
+    },
+    {
+      "alpha": 0.2,
+      "beta_0": -2.6686896020729414,
+      "beta_B": 1.8648587798678966,
+      "loss": 0.37969019788719666,
+      "iterations": 4,
+      "projected_gradient_norm": 1.6318614090433177e-09,
+      "converged": true
+    },
+    {
+      "alpha": 0.3,
+      "beta_0": -2.668268675551574,
+      "beta_B": 1.7868690213168144,
+      "loss": 0.3753837567901864,
+      "iterations": 4,
+      "projected_gradient_norm": 1.9182917985869155e-09,
+      "converged": true
+    },
+    {
+      "alpha": 0.4,
+      "beta_0": -2.6697106307835883,
+      "beta_B": 1.713042389974414,
+      "loss": 0.3717614935379076,
+      "iterations": 4,
+      "projected_gradient_norm": 2.2892183707053283e-09,
+      "converged": true
+    },
+    {
+      "alpha": 0.5,
+      "beta_0": -2.6728100817161375,
+      "beta_B": 1.6430798348756466,
+      "loss": 0.3687728944953268,
+      "iterations": 4,
+      "projected_gradient_norm": 2.7603600381453394e-09,
+      "converged": true
+    },
+    {
+      "alpha": 0.6,
+      "beta_0": -2.677377381006059,
+      "beta_B": 1.576686885688293,
+      "loss": 0.36637087590155415,
+      "iterations": 4,
+      "projected_gradient_norm": 3.3511213780536434e-09,
+      "converged": true
+    },
+    {
+      "alpha": 0.7,
+      "beta_0": -2.68323875899642,
+      "beta_B": 1.5135779105180425,
+      "loss": 0.3645116691899656,
+      "iterations": 4,
+      "projected_gradient_norm": 4.085169074949613e-09,
+      "converged": true
+    },
+    {
+      "alpha": 0.8,
+      "beta_0": -2.6902363927314283,
+      "beta_B": 1.453479768308145,
+      "loss": 0.3631547251405199,
+      "iterations": 4,
+      "projected_gradient_norm": 4.990776011889016e-09,
+      "converged": true
+    },
+    {
+      "alpha": 0.9,
+      "beta_0": -2.69822829186034,
+      "beta_B": 1.3961346546999946,
+      "loss": 0.3622626050171004,
+      "iterations": 4,
+      "projected_gradient_norm": 6.1011954095055664e-09,
+      "converged": true
+    },
+    {
+      "alpha": 1.0,
+      "beta_0": -2.7070878603941573,
+      "beta_B": 1.341301937403518,
+      "loss": 0.3618008476797353,
+      "iterations": 4,
+      "projected_gradient_norm": 7.455028397530704e-09,
+      "converged": true
+    }
+  ]
+}

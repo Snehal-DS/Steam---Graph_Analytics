@@ -1,0 +1,18 @@
+{
+  "status": "BUILT",
+  "input": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\scgrec_l2_game_metadata_parquet",
+  "output": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics\\data\\processed\\student_b_graph_analytics\\metadata_graph_v1",
+  "vertex_counts_by_type": {
+    "genre": 22,
+    "publisher": 680,
+    "game": 2238
+  },
+  "edge_counts_by_relationship": {
+    "has_genre": 3842,
+    "published_by": 2343
+  },
+  "total_vertices": 2940,
+  "total_edges": 6185,
+  "missing_source_vertices": 0,
+  "missing_destination_vertices": 0
+}

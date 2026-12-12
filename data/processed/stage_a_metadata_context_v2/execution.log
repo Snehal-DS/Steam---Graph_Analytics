@@ -1,0 +1,10 @@
+2026-12-06 18:43:00,528 | INFO | Preflight passed: edge equivalence, publisher checks, keyed split integrity.
+2026-12-06 18:43:27,324 | ERROR | Stage A stopped: Exact candidate-score equivalence failed: {'comparison': 'all available affected-user candidate scores vs diagnostic A', 'reference_candidate_rows': 893, 'candidate_candidate_rows': 932, 'reference_only_candidates': 0, 'candidate_only_candidates': 39, 'exact_score_differences': 84, 'max_absolute_score_difference': 4.440892098500626e-16, 'passed': False}
+Traceback (most recent call last):
+  File "C:\Naa Code\Code SK SEM 5\Adv Big Data Tools\Steam - Graph_Analytics\src\run_stage_a_metadata_context_recommender_v2.py", line 561, in main
+    diagnostic_a_candidate_score_check = exact_score_equivalence(
+        diagnostic_a_score_reference, recreated_diagnostic_user_scores,
+        "all available affected-user candidate scores vs diagnostic A")
+  File "C:\Naa Code\Code SK SEM 5\Adv Big Data Tools\Steam - Graph_Analytics\src\run_stage_a_metadata_context_recommender_v2.py", line 304, in exact_score_equivalence
+    raise ValueError(f"Exact candidate-score equivalence failed: {result}")
+ValueError: Exact candidate-score equivalence failed: {'comparison': 'all available affected-user candidate scores vs diagnostic A', 'reference_candidate_rows': 893, 'candidate_candidate_rows': 932, 'reference_only_candidates': 0, 'candidate_only_candidates': 39, 'exact_score_differences': 84, 'max_absolute_score_difference': 4.440892098500626e-16, 'passed': False}

@@ -1,0 +1,2 @@
+2026-12-06 19:11:53,610 | INFO | Candidate key comparison: current=9836175 reference=9836175 missing=0 extra=0.
+2026-12-06 19:12:08,428 | INFO | Variant A candidate-key, available-score, and Top-20 exact gates passed. No Stage A experiment was run.

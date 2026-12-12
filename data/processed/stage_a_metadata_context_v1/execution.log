@@ -1,0 +1,8 @@
+2026-12-06 17:44:23,860 | INFO | Preflight passed: edge equivalence, publisher checks, keyed split integrity.
+2026-12-06 17:45:01,661 | ERROR | Stage A stopped: Regenerated baseline top-20 differs from saved baseline; stopping before validation tuning: {'current_top20_rows': 1000000, 'saved_top20_rows': 1000000, 'current_users': 50000, 'saved_users': 50000, 'current_only_ranked_items': 10, 'saved_only_ranked_items': 10, 'passed': False}
+Traceback (most recent call last):
+  File "C:\Naa Code\Code SK SEM 5\Adv Big Data Tools\Steam - Graph_Analytics\src\run_stage_a_metadata_context_recommender.py", line 412, in main
+    top20_check = baseline_prediction_equivalence(baseline_top20, saved_recs)
+  File "C:\Naa Code\Code SK SEM 5\Adv Big Data Tools\Steam - Graph_Analytics\src\run_stage_a_metadata_context_recommender.py", line 264, in baseline_prediction_equivalence
+    raise ValueError(f"Regenerated baseline top-20 differs from saved baseline; stopping before validation tuning: {result}")
+ValueError: Regenerated baseline top-20 differs from saved baseline; stopping before validation tuning: {'current_top20_rows': 1000000, 'saved_top20_rows': 1000000, 'current_users': 50000, 'saved_users': 50000, 'current_only_ranked_items': 10, 'saved_only_ranked_items': 10, 'passed': False}

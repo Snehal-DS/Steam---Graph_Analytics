@@ -1,0 +1,47 @@
+{
+  "project": {
+    "name": "Steam Graph Analytics - Integrated Framework (Reciprocal Variant)",
+    "project_root": "C:\\Naa Code\\Code SK SEM 5\\Adv Big Data Tools\\Steam - Graph_Analytics",
+    "timezone": "UTC"
+  },
+  "spark": {
+    "app_name": "SteamGraphAnalytics_Reciprocal",
+    "master": "local[2]",
+    "driver_memory": "4g",
+    "shuffle_partitions": 16,
+    "adaptive_enabled": true,
+    "graphframes_python_package": "graphframes-py==0.12.3",
+    "graphframes_maven_package": "io.graphframes:graphframes-spark4_2.13:0.12.3"
+  },
+  "paths": {
+    "l1_parquet": "data/processed/scgrec_l1_train_parquet",
+    "l2_parquet": "data/processed/scgrec_l2_game_metadata_parquet",
+    "shared_pairs_parquet": "data/processed/shared_audience_baseline_v1/top_shared_audience_game_pairs_parquet",
+    "shared_recs_parquet": "data/processed/shared_audience_baseline_v1/user_recommendations_parquet",
+    "test_game_txt": "data/external/scgrec/steam_data/test_data/test_game.txt",
+    "valid_game_txt": "data/external/scgrec/steam_data/valid_data/valid_game.txt",
+    "fronkon_csv": "D:\\Btech Rsrcs\\Sem 5 SK\\Adv Big Data Tools\\Project A\\Dataset\\Fronkon Dataset.csv",
+    "graph_output_root": "data/processed/student_b_graph_analytics",
+    "report_output_root": "reports/experiments"
+  },
+  "columns": {
+    "l1_user_id": "user_id",
+    "l1_app_id": "app_id",
+    "l2_app_id": "app_id",
+    "l2_name": "name",
+    "l2_genres": "genres",
+    "l2_publishers": "publishers",
+    "edge_src": "source_app_id",
+    "edge_dst": "candidate_app_id",
+    "edge_weight": "co_purchase_score",
+    "edge_rank": "neighbor_rank"
+  },
+  "graph": {
+    "add_reverse_edges": true,
+    "expected_weight_min": 0.0,
+    "expected_weight_max": 0.5,
+    "lpa_max_iter": 5,
+    "pagerank_reset_probability": 0.15,
+    "pagerank_max_iter": 10
+  }
+}
