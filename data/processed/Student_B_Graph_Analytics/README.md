@@ -3,7 +3,7 @@
 **Course:** Advanced Big Data Tools, Woosong University  
 **Track:** Track 2 — Spark DataFrames, Spark SQL and Graph Analytics  
 **Project:** Graph-Based Steam Game Recommendation with Spark and GraphFrames  
-**Evidence cut-off:** 5 December 2026
+**Evidence cut-off:** 12 December 2026
 
 This package continues the Student B implementation using Student A's prepared Parquet outputs. It does not regenerate Student A's 95-million-row pipelines or modify source outputs. The current workspace has completed and validated metadata, directed behavioral, and reciprocal behavioral graph builds and GraphFrames analytics. See `docs/QA_STATUS.md` and `reports/experiments/implementation_status_report.md` for evidence and remaining blockers.
 
@@ -14,7 +14,7 @@ This package continues the Student B implementation using Student A's prepared P
 - GraphFrames results are available for `metadata_graph_v1`, `behavioral_graph_v1`, and `behavioral_graph_reciprocal_v1` in `data/processed/student_b_graph_analytics/`.
 - Fronkon provides a separate static controversy candidate, not monthly controversy values. Its overlap with L1 and L2 is limited; formula choice and recommender integration remain unapproved. Keep this analysis separate from recommendation results.
 - The graph recommendation extension is disabled until the team approves it and a test-interaction Parquet with a confirmed schema is provided.
-- The separate probabilistic metadata-context recommender is now trained and validation-selected; its held-out test-only recovery completed. See [`reports/final_submission_evidence/STUDENT_B_FINAL_EVIDENCE_SUMMARY.md`](reports/final_submission_evidence/STUDENT_B_FINAL_EVIDENCE_SUMMARY.md) for results and limitations.
+- The separate probabilistic metadata-context recommender is trained and validation-selected (?=0.6). Three successful test-only recovery runs produced a median runtime of 353.140 seconds; training and validation were not rerun. See [`reports/final_submission_evidence/STUDENT_B_FINAL_EVIDENCE_SUMMARY.md`](reports/final_submission_evidence/STUDENT_B_FINAL_EVIDENCE_SUMMARY.md) for results, runtime evidence, and limitations.
 
 ## Package structure
 
