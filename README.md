@@ -158,6 +158,19 @@ Evaluated on the **same 50,000-user held-out test population** (116,313 relevanc
 
 These results show consistent descriptive improvements across precision, recall, and ranking quality (NDCG) at both $K=10$ and $K=20$. No bootstrap confidence intervals or statistical significance tests were computed, so causal proof is not claimed.
 
+### Repeated Test-Recovery Runtime
+
+Three successful test-only recovery runs were performed using the frozen probabilistic model (`alpha = 0.6`). Training and validation were not rerun.
+
+| Run | Runtime (seconds) |
+|---|---:|
+| Run 1 | 351.833 |
+| Run 2 | 353.140 |
+| Run 3 | 357.214 |
+| **Median** | **353.140** |
+
+The median runtime was **353.140 seconds (5 minutes 53.14 seconds)**. This measures test-only recovery, not the full training pipeline.
+
 | Six-Metric Comparison | NDCG@10 & NDCG@20 | Metric Improvement Summary |
 |---|---|---|
 | ![Baseline vs Probabilistic](data/processed/Student_B_Graph_Analytics/reports/final_submission_evidence/graph_visualizations/publication_figures/FigG_Baseline_vs_Probabilistic_Test_Metrics.png) | ![NDCG Comparison](data/processed/Student_B_Graph_Analytics/reports/final_submission_evidence/graph_visualizations/publication_figures/FigH_NDCG_Test_Comparison.png) | ![Improvement Summary](data/processed/Student_B_Graph_Analytics/reports/final_submission_evidence/graph_visualizations/publication_figures/FigI_Test_Metric_Improvement_Summary.png) |
